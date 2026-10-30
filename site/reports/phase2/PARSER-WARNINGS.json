@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "warningCount": 23,
+  "items": [
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-2",
+      "nodeId": "humberts-antiphonal-ch-d-2-node-00035",
+      "lineNumber": 180,
+      "serviceMarker": "Nat.v=C",
+      "serviceBaseToken": "Nat.v",
+      "nearestParentId": "humberts-antiphonal-ch-d-2-node-00025",
+      "nearestParentToken": "Nat",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00046",
+      "lineNumber": 245,
+      "serviceMarker": "LXX.f=L",
+      "serviceBaseToken": "LXX.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00002",
+      "nearestParentToken": "LXX",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00048",
+      "lineNumber": 254,
+      "serviceMarker": "LXX.f=V",
+      "serviceBaseToken": "LXX.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00002",
+      "nearestParentToken": "LXX",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00085",
+      "lineNumber": 442,
+      "serviceMarker": "LX.f=L",
+      "serviceBaseToken": "LX.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00051",
+      "nearestParentToken": "LX",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00087",
+      "lineNumber": 450,
+      "serviceMarker": "LX.f=V",
+      "serviceBaseToken": "LX.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00051",
+      "nearestParentToken": "LX",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00141",
+      "lineNumber": 710,
+      "serviceMarker": "L,vi=L",
+      "serviceBaseToken": "L,vi",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00140",
+      "nearestParentToken": "0,vi",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-4",
+      "nodeId": "humberts-antiphonal-ch-d-4-node-00143",
+      "lineNumber": 717,
+      "serviceMarker": "L,vi=W",
+      "serviceBaseToken": "L,vi",
+      "nearestParentId": "humberts-antiphonal-ch-d-4-node-00140",
+      "nearestParentToken": "0,vi",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00097",
+      "lineNumber": 469,
+      "serviceMarker": "0,iv=L",
+      "serviceBaseToken": "0,iv",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00096",
+      "nearestParentToken": "0,v",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00099",
+      "lineNumber": 476,
+      "serviceMarker": "0,iv=W",
+      "serviceBaseToken": "0,iv",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00096",
+      "nearestParentToken": "0,v",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00147",
+      "lineNumber": 688,
+      "serviceMarker": "1.f=L",
+      "serviceBaseToken": "1.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00120",
+      "nearestParentToken": "1",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00149",
+      "lineNumber": 696,
+      "serviceMarker": "1.f=W",
+      "serviceBaseToken": "1.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00120",
+      "nearestParentToken": "1",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00192",
+      "lineNumber": 909,
+      "serviceMarker": "2.f=L",
+      "serviceBaseToken": "2.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00187",
+      "nearestParentToken": "2",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00194",
+      "lineNumber": 916,
+      "serviceMarker": "2.f=W",
+      "serviceBaseToken": "2.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00187",
+      "nearestParentToken": "2",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00201",
+      "lineNumber": 942,
+      "serviceMarker": "3.f=L",
+      "serviceBaseToken": "3.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00196",
+      "nearestParentToken": "3",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00203",
+      "lineNumber": 949,
+      "serviceMarker": "3.f=W",
+      "serviceBaseToken": "3.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00196",
+      "nearestParentToken": "3",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00217",
+      "lineNumber": 1015,
+      "serviceMarker": "4.f=L",
+      "serviceBaseToken": "4.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00205",
+      "nearestParentToken": "4",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "humberts-antiphonal-ch-d-6",
+      "nodeId": "humberts-antiphonal-ch-d-6-node-00219",
+      "lineNumber": 1023,
+      "serviceMarker": "4.f=W",
+      "serviceBaseToken": "4.f",
+      "nearestParentId": "humberts-antiphonal-ch-d-6-node-00205",
+      "nearestParentToken": "4",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "rhymed-offices-ch-ro-c",
+      "nodeId": "rhymed-offices-ch-ro-c-node-00102",
+      "lineNumber": 552,
+      "serviceMarker": "CthrnA=M",
+      "serviceBaseToken": "CthrnA",
+      "nearestParentId": "rhymed-offices-ch-ro-c-node-00097",
+      "nearestParentToken": "CB20",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "rhymed-offices-ch-ro-c",
+      "nodeId": "rhymed-offices-ch-ro-c-node-00110",
+      "lineNumber": 598,
+      "serviceMarker": "CthrnA=L",
+      "serviceBaseToken": "CthrnA",
+      "nearestParentId": "rhymed-offices-ch-ro-c-node-00097",
+      "nearestParentToken": "CB20",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "rhymed-offices-ch-ro-c",
+      "nodeId": "rhymed-offices-ch-ro-c-node-00117",
+      "lineNumber": 634,
+      "serviceMarker": "CthrnA=W",
+      "serviceBaseToken": "CthrnA",
+      "nearestParentId": "rhymed-offices-ch-ro-c-node-00097",
+      "nearestParentToken": "CB20",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "rhymed-offices-ch-ro-y",
+      "nodeId": "rhymed-offices-ch-ro-y-node-00150",
+      "lineNumber": 1031,
+      "serviceMarker": "YV54=M",
+      "serviceBaseToken": "YV54",
+      "nearestParentId": "rhymed-offices-ch-ro-y-node-00123",
+      "nearestParentToken": "YV42",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "rhymed-offices-ch-ro-y",
+      "nodeId": "rhymed-offices-ch-ro-y-node-00162",
+      "lineNumber": 1088,
+      "serviceMarker": "YV54=M",
+      "serviceBaseToken": "YV54",
+      "nearestParentId": "rhymed-offices-ch-ro-y-node-00123",
+      "nearestParentToken": "YV42",
+      "parentTokenMatches": false
+    },
+    {
+      "sourceFileId": "manuscript-sources-mss-p",
+      "kind": "record-head-count",
+      "recordsWithoutStandardHead": [
+        "manuscript-sources-mss-p-record-0049"
+      ],
+      "recordsWithMultipleStandardHeads": []
+    }
+  ]
+}

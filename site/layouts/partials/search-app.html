@@ -1,0 +1,44 @@
+<section
+  class="search-app"
+  data-site-root="{{ "" | relURL }}"
+  data-flexsearch-url="{{ "vendor/flexsearch.bundle.module.min.mjs" | relURL }}"
+  aria-label="Search records"
+>
+  <form id="search-form" class="search-form" role="search">
+    <div class="form-field">
+      <label for="collection-select">Collection</label>
+      <select id="collection-select" name="collection">
+        <option value="all">All collections</option>
+        <option value="manuscript-sources">Manuscript sources</option>
+        <option value="manuscript-reference-index">Manuscript name index</option>
+        <option value="humberts-antiphonal">Humbert's Antiphonal</option>
+        <option value="rhymed-offices">Rhymed offices</option>
+      </select>
+    </div>
+    <div class="form-field query-field">
+      <label for="search-query">Search terms</label>
+      <input id="search-query" name="q" type="search" autocomplete="off" placeholder="Try Bregenz, AGU, ecce nomen, or 3e" required>
+    </div>
+    <div class="form-field">
+      <label for="kind-filter">Record type</label>
+      <select id="kind-filter" name="kind">
+        <option value="">All types</option>
+        <option value="indexed-source-record">Standard manuscript record</option>
+        <option value="record-without-standard-head">Unheaded source block</option>
+        <option value="reference-index-row">Name-index row</option>
+        <option value="occasion">Humbert occasion</option>
+        <option value="office">Rhymed office</option>
+      </select>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="button-primary">Search</button>
+      <button type="reset" class="button-secondary">Clear</button>
+    </div>
+  </form>
+
+  <p class="search-help">Search loads indexes for the selected collections. Check punctuation-heavy and pitch-code matches against the source passage.</p>
+  <p id="search-status" class="search-status" role="status" aria-live="polite">Choose a collection and enter a search term.</p>
+  <ol id="search-results" class="search-results" aria-label="Search results"></ol>
+  <noscript><p class="warning-note">Search requires JavaScript. Use the <a href="{{ "records/" | relURL }}">record collection list</a> to browse static pages without search.</p></noscript>
+</section>
+<script type="module" src="{{ "js/search.js" | relURL }}"></script>

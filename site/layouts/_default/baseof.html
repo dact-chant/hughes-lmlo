@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Lang | default "en" }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ .Description | default .Site.Title }}">
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="site-brand" href="{{ "" | relURL }}">{{ .Site.Title }}</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ "search/" | relURL }}">Search</a>
+        <a href="{{ "records/" | relURL }}">Browse</a>
+        <a href="{{ "saints/" | relURL }}">Saints &amp; feasts</a>
+        <a href="{{ "about/" | relURL }}">About</a>
+      </nav>
+    </header>
+    <main id="main">
+      {{ block "main" . }}{{ end }}
+    </main>
+    <footer class="site-footer">
+      <p>Andrew Hughes’ LMLO · Source disks only · Published with permission from the Pontifical Institute for Medieval Studies.</p>
+      <p><a href="{{ "about/" | relURL }}">Data scope, encoding, and project notes</a></p>
+    </footer>
+  </body>
+</html>

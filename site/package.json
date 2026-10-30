@@ -1,0 +1,21 @@
+{
+  "name": "hughes-lmlo-static-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit:source": "python3 -B scripts/audit_sources.py",
+    "convert:source": "python3 -B scripts/convert_source_data.py",
+    "test:source": "python3 -B -m unittest discover -s scripts -p 'test_*.py' -v",
+    "measure:search": "node scripts/measure_search_index.mjs",
+    "prepare:site": "python3 -B scripts/build_site_data.py --scope full && node scripts/build_site_search.mjs",
+    "test:search": "node --check static/js/search.js && node scripts/test_site_search.mjs",
+    "test:hugo-output": "python3 -B scripts/smoke_hugo_output.py",
+    "test:site": "npm run prepare:site && npm run test:search && hugo --minify --baseURL http://localhost:1313/ && npm run test:hugo-output",
+    "build": "npm run prepare:site && hugo --minify",
+    "serve": "npm run prepare:site && hugo server --baseURL http://localhost:1313/",
+    "build:pages": "npm run prepare:site && python3 -B scripts/build_pages.py"
+  },
+  "dependencies": {
+    "flexsearch": "0.8.212"
+  }
+}

@@ -1,0 +1,2012 @@
+{
+  "collections": {
+    "humberts-antiphonal": {
+      "inventory": {
+        "records": 248,
+        "occasion": 248,
+        "service": 671,
+        "chant": 3233,
+        "pitch_preview": 1878,
+        "melodyword_match": 40726,
+        "searchable_melody_match": 3057,
+        "accidentals_applied": 369,
+        "melisma_match": 5623,
+        "melodyword_truncated_or_unparsed": 3521,
+        "melisma_ambiguous_or_missing_word": 427,
+        "withheld": 1345,
+        "accidentals_withheld": 715,
+        "searchable_melody_not_comparable": 165,
+        "melodyword_alignment_not_comparable": 16,
+        "melisma_mismatch": 2,
+        "searchable_melody_mismatch": 1,
+        "proper_names": 1
+      },
+      "warnings": {
+        "unresolved_source_marker": 1534,
+        "uninterpreted_source_block": 1194,
+        "missing_verified_final": 725,
+        "chant_accidental_context_requires_review": 721,
+        "unresolved_accidental_scope": 716,
+        "inline_scope_crosses_words_or_articulations": 398,
+        "sign_without_following_b_before_next_sign": 233,
+        "unresolved_notation_or_clef_context": 235,
+        "absent_or_multiple_b_registers": 226,
+        "transposed_or_unverified_modal_context": 279,
+        "qualified_extreme_pitch_requires_review": 121,
+        "header_service_conflicts_with_parent": 273,
+        "ornament_without_preceding_pitch": 61,
+        "service_parent_token_mismatch": 17,
+        "unterminated_delimited_block": 14,
+        "incomplete_source_block": 18,
+        "unsupported_musical_material": 12,
+        "syllable_without_pitch": 3,
+        "cross_block_or_variant_scope": 3,
+        "uninterpreted_closing_tag": 1,
+        "repercussion_without_preceding_pitch": 1,
+        "accidental_apparatus_requires_review": 2,
+        "qualified_accidental": 2
+      }
+    },
+    "rhymed-offices": {
+      "inventory": {
+        "records": 70,
+        "office": 70,
+        "information": 66,
+        "proper_names": 66,
+        "service": 311,
+        "chant": 2852,
+        "pitch_preview": 1861,
+        "melodyword_match": 36304,
+        "melisma_match": 4411,
+        "searchable_melody_match": 2566,
+        "melodyword_truncated_or_unparsed": 2798,
+        "accidentals_applied": 222,
+        "withheld": 1143,
+        "accidentals_withheld": 805,
+        "melodyword_alignment_not_comparable": 133,
+        "searchable_melody_mismatch": 119,
+        "melisma_mismatch": 171,
+        "searchable_melody_not_comparable": 300,
+        "melisma_ambiguous_or_missing_word": 156,
+        "melodyword_not_comparable": 5
+      },
+      "warnings": {
+        "uninterpreted_source_block": 629,
+        "chant_accidental_context_requires_review": 899,
+        "unresolved_accidental_scope": 825,
+        "inline_scope_crosses_words_or_articulations": 569,
+        "transposed_or_unverified_modal_context": 215,
+        "unresolved_notation_or_clef_context": 326,
+        "unresolved_source_marker": 287,
+        "cross_block_or_variant_scope": 58,
+        "absent_or_multiple_b_registers": 102,
+        "qualified_extreme_pitch_requires_review": 113,
+        "syllable_without_pitch": 42,
+        "unsupported_musical_material": 112,
+        "missing_verified_final": 146,
+        "sign_without_following_b_before_next_sign": 134,
+        "unknown_formatting": 8,
+        "qualified_accidental": 8,
+        "repercussion_without_preceding_pitch": 7,
+        "unterminated_delimited_block": 28,
+        "incomplete_source_block": 23,
+        "accidental_apparatus_requires_review": 7,
+        "ornament_without_preceding_pitch": 34,
+        "header_service_conflicts_with_parent": 179,
+        "uninterpreted_closing_tag": 10,
+        "service_parent_token_mismatch": 5,
+        "no_chantwords": 4
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00159",
+      "collection": "rhymed-offices",
+      "html_bytes": 630439,
+      "gzip_bytes": 88891
+    },
+    {
+      "id": "rhymed-offices-ch-ro-e-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 564225,
+      "gzip_bytes": 95580
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 492319,
+      "gzip_bytes": 75614
+    },
+    {
+      "id": "rhymed-offices-ch-ro-s-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 482124,
+      "gzip_bytes": 78587
+    },
+    {
+      "id": "rhymed-offices-ch-ro-y-node-00004",
+      "collection": "rhymed-offices",
+      "html_bytes": 481938,
+      "gzip_bytes": 73622
+    },
+    {
+      "id": "rhymed-offices-ch-ro-o-node-00168",
+      "collection": "rhymed-offices",
+      "html_bytes": 448513,
+      "gzip_bytes": 65512
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00100",
+      "collection": "rhymed-offices",
+      "html_bytes": 430411,
+      "gzip_bytes": 68732
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00286",
+      "collection": "rhymed-offices",
+      "html_bytes": 413202,
+      "gzip_bytes": 63948
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00119",
+      "collection": "rhymed-offices",
+      "html_bytes": 410222,
+      "gzip_bytes": 70233
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00338",
+      "collection": "rhymed-offices",
+      "html_bytes": 390531,
+      "gzip_bytes": 63356
+    },
+    {
+      "id": "rhymed-offices-ch-ro-o-node-00103",
+      "collection": "rhymed-offices",
+      "html_bytes": 389768,
+      "gzip_bytes": 60889
+    },
+    {
+      "id": "rhymed-offices-ch-ro-s-node-00073",
+      "collection": "rhymed-offices",
+      "html_bytes": 385153,
+      "gzip_bytes": 60887
+    },
+    {
+      "id": "rhymed-offices-ch-ro-f-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 383205,
+      "gzip_bytes": 63136
+    },
+    {
+      "id": "rhymed-offices-ch-ro-ik-node-00112",
+      "collection": "rhymed-offices",
+      "html_bytes": 380343,
+      "gzip_bytes": 61035
+    },
+    {
+      "id": "rhymed-offices-ch-ro-ik-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 374275,
+      "gzip_bytes": 62055
+    },
+    {
+      "id": "rhymed-offices-ch-ro-g-node-00088",
+      "collection": "rhymed-offices",
+      "html_bytes": 374157,
+      "gzip_bytes": 62149
+    },
+    {
+      "id": "rhymed-offices-ch-ro-l-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 372839,
+      "gzip_bytes": 61543
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-2-node-00025",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 363133,
+      "gzip_bytes": 52352
+    },
+    {
+      "id": "rhymed-offices-ch-ro-b-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 356153,
+      "gzip_bytes": 57023
+    },
+    {
+      "id": "rhymed-offices-ch-ro-s-node-00164",
+      "collection": "rhymed-offices",
+      "html_bytes": 349272,
+      "gzip_bytes": 57371
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00346",
+      "collection": "rhymed-offices",
+      "html_bytes": 345376,
+      "gzip_bytes": 50061
+    },
+    {
+      "id": "rhymed-offices-ch-ro-e-node-00082",
+      "collection": "rhymed-offices",
+      "html_bytes": 343419,
+      "gzip_bytes": 50724
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00229",
+      "collection": "rhymed-offices",
+      "html_bytes": 343122,
+      "gzip_bytes": 56551
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00226",
+      "collection": "rhymed-offices",
+      "html_bytes": 343118,
+      "gzip_bytes": 54436
+    },
+    {
+      "id": "rhymed-offices-ch-ro-s-node-00217",
+      "collection": "rhymed-offices",
+      "html_bytes": 342871,
+      "gzip_bytes": 59197
+    },
+    {
+      "id": "rhymed-offices-ch-ro-y-node-00123",
+      "collection": "rhymed-offices",
+      "html_bytes": 339728,
+      "gzip_bytes": 53134
+    },
+    {
+      "id": "rhymed-offices-ch-ro-l-node-00062",
+      "collection": "rhymed-offices",
+      "html_bytes": 339676,
+      "gzip_bytes": 56245
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 336851,
+      "gzip_bytes": 57159
+    },
+    {
+      "id": "rhymed-offices-ch-ro-y-node-00067",
+      "collection": "rhymed-offices",
+      "html_bytes": 328845,
+      "gzip_bytes": 52385
+    },
+    {
+      "id": "rhymed-offices-ch-ro-o-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 328381,
+      "gzip_bytes": 52736
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00313",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 328224,
+      "gzip_bytes": 47660
+    },
+    {
+      "id": "rhymed-offices-ch-ro-h-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 326058,
+      "gzip_bytes": 53924
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 324701,
+      "gzip_bytes": 46653
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00039",
+      "collection": "rhymed-offices",
+      "html_bytes": 324426,
+      "gzip_bytes": 52784
+    },
+    {
+      "id": "rhymed-offices-ch-ro-o-node-00050",
+      "collection": "rhymed-offices",
+      "html_bytes": 307248,
+      "gzip_bytes": 47301
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00174",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 305681,
+      "gzip_bytes": 43330
+    },
+    {
+      "id": "rhymed-offices-ch-ro-e-node-00137",
+      "collection": "rhymed-offices",
+      "html_bytes": 300574,
+      "gzip_bytes": 49084
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00066",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 299192,
+      "gzip_bytes": 40081
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00452",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 299099,
+      "gzip_bytes": 41721
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00434",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 297138,
+      "gzip_bytes": 43673
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00099",
+      "collection": "rhymed-offices",
+      "html_bytes": 294063,
+      "gzip_bytes": 48657
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00120",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 294006,
+      "gzip_bytes": 40852
+    },
+    {
+      "id": "rhymed-offices-ch-ro-h-node-00060",
+      "collection": "rhymed-offices",
+      "html_bytes": 293464,
+      "gzip_bytes": 48185
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00280",
+      "collection": "rhymed-offices",
+      "html_bytes": 291902,
+      "gzip_bytes": 49367
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00085",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 291163,
+      "gzip_bytes": 40200
+    },
+    {
+      "id": "rhymed-offices-ch-ro-d-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 290657,
+      "gzip_bytes": 47937
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 287266,
+      "gzip_bytes": 40141
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00169",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 285581,
+      "gzip_bytes": 48484
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00070",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 284274,
+      "gzip_bytes": 45230
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00168",
+      "collection": "rhymed-offices",
+      "html_bytes": 283192,
+      "gzip_bytes": 47665
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00286",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 282294,
+      "gzip_bytes": 41359
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00112",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 280881,
+      "gzip_bytes": 39046
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00007",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 279868,
+      "gzip_bytes": 40140
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00232",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 278668,
+      "gzip_bytes": 44380
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00147",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 276944,
+      "gzip_bytes": 42825
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 275834,
+      "gzip_bytes": 41683
+    },
+    {
+      "id": "rhymed-offices-ch-ro-g-node-00045",
+      "collection": "rhymed-offices",
+      "html_bytes": 275372,
+      "gzip_bytes": 43959
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00258",
+      "collection": "rhymed-offices",
+      "html_bytes": 273715,
+      "gzip_bytes": 43008
+    },
+    {
+      "id": "rhymed-offices-ch-ro-ik-node-00064",
+      "collection": "rhymed-offices",
+      "html_bytes": 269357,
+      "gzip_bytes": 41664
+    },
+    {
+      "id": "rhymed-offices-ch-ro-h-node-00104",
+      "collection": "rhymed-offices",
+      "html_bytes": 267137,
+      "gzip_bytes": 43046
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00082",
+      "collection": "rhymed-offices",
+      "html_bytes": 265306,
+      "gzip_bytes": 43538
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00088",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 265243,
+      "gzip_bytes": 38990
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00067",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 265175,
+      "gzip_bytes": 37680
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00091",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 265032,
+      "gzip_bytes": 38489
+    },
+    {
+      "id": "rhymed-offices-ch-ro-b-node-00109",
+      "collection": "rhymed-offices",
+      "html_bytes": 263700,
+      "gzip_bytes": 39972
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00214",
+      "collection": "rhymed-offices",
+      "html_bytes": 263535,
+      "gzip_bytes": 43715
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00183",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 261940,
+      "gzip_bytes": 37602
+    },
+    {
+      "id": "rhymed-offices-ch-ro-y-node-00179",
+      "collection": "rhymed-offices",
+      "html_bytes": 261883,
+      "gzip_bytes": 42348
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00043",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 261417,
+      "gzip_bytes": 36871
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00119",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 261098,
+      "gzip_bytes": 41632
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00147",
+      "collection": "rhymed-offices",
+      "html_bytes": 260291,
+      "gzip_bytes": 42561
+    },
+    {
+      "id": "rhymed-offices-ch-ro-l-node-00123",
+      "collection": "rhymed-offices",
+      "html_bytes": 260261,
+      "gzip_bytes": 41462
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00274",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 260111,
+      "gzip_bytes": 43144
+    },
+    {
+      "id": "rhymed-offices-ch-ro-b-node-00065",
+      "collection": "rhymed-offices",
+      "html_bytes": 258116,
+      "gzip_bytes": 41617
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00113",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 258069,
+      "gzip_bytes": 39900
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00055",
+      "collection": "rhymed-offices",
+      "html_bytes": 257783,
+      "gzip_bytes": 40195
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 257066,
+      "gzip_bytes": 37100
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00185",
+      "collection": "rhymed-offices",
+      "html_bytes": 256869,
+      "gzip_bytes": 43644
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00105",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 255293,
+      "gzip_bytes": 40593
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 253574,
+      "gzip_bytes": 38323
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00140",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 253414,
+      "gzip_bytes": 40767
+    },
+    {
+      "id": "rhymed-offices-ch-ro-b-node-00152",
+      "collection": "rhymed-offices",
+      "html_bytes": 252059,
+      "gzip_bytes": 39924
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00146",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 250819,
+      "gzip_bytes": 38734
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00228",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 250357,
+      "gzip_bytes": 36215
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00056",
+      "collection": "rhymed-offices",
+      "html_bytes": 249267,
+      "gzip_bytes": 40654
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 246336,
+      "gzip_bytes": 38227
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00485",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 245925,
+      "gzip_bytes": 36292
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00061",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 245619,
+      "gzip_bytes": 37436
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 244487,
+      "gzip_bytes": 36891
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00215",
+      "collection": "rhymed-offices",
+      "html_bytes": 243116,
+      "gzip_bytes": 39640
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00367",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 240568,
+      "gzip_bytes": 36764
+    },
+    {
+      "id": "rhymed-offices-ch-ro-d-node-00054",
+      "collection": "rhymed-offices",
+      "html_bytes": 237842,
+      "gzip_bytes": 38622
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-2-node-00105",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 237468,
+      "gzip_bytes": 36577
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00176",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 235184,
+      "gzip_bytes": 38735
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00020",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 234563,
+      "gzip_bytes": 38234
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00229",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 234060,
+      "gzip_bytes": 35635
+    },
+    {
+      "id": "rhymed-offices-ch-ro-g-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 231914,
+      "gzip_bytes": 38465
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00044",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 231514,
+      "gzip_bytes": 37957
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00008",
+      "collection": "rhymed-offices",
+      "html_bytes": 228965,
+      "gzip_bytes": 38989
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00187",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 226882,
+      "gzip_bytes": 34126
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00274",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 222470,
+      "gzip_bytes": 33523
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00082",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 222070,
+      "gzip_bytes": 32696
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 217842,
+      "gzip_bytes": 33728
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00221",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 211650,
+      "gzip_bytes": 32232
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00528",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 208153,
+      "gzip_bytes": 30757
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-9-node-00007",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 206184,
+      "gzip_bytes": 31721
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 202379,
+      "gzip_bytes": 29690
+    },
+    {
+      "id": "rhymed-offices-ch-ro-e-node-00188",
+      "collection": "rhymed-offices",
+      "html_bytes": 196913,
+      "gzip_bytes": 32734
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 192328,
+      "gzip_bytes": 30584
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00051",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 186764,
+      "gzip_bytes": 28843
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00081",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 183394,
+      "gzip_bytes": 29838
+    },
+    {
+      "id": "rhymed-offices-ch-ro-l-node-00169",
+      "collection": "rhymed-offices",
+      "html_bytes": 180824,
+      "gzip_bytes": 28018
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00141",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 179541,
+      "gzip_bytes": 29345
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00147",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 178306,
+      "gzip_bytes": 29000
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00090",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 176820,
+      "gzip_bytes": 28600
+    },
+    {
+      "id": "rhymed-offices-ch-ro-s-node-00134",
+      "collection": "rhymed-offices",
+      "html_bytes": 170090,
+      "gzip_bytes": 28390
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00223",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 169643,
+      "gzip_bytes": 27263
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00250",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 168386,
+      "gzip_bytes": 23928
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 164825,
+      "gzip_bytes": 23905
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00147",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 161591,
+      "gzip_bytes": 19993
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00232",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 152410,
+      "gzip_bytes": 22544
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00219",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 151611,
+      "gzip_bytes": 24663
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00269",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 145125,
+      "gzip_bytes": 22100
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00243",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 139832,
+      "gzip_bytes": 22186
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00191",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 133997,
+      "gzip_bytes": 22056
+    },
+    {
+      "id": "rhymed-offices-ch-ro-x-node-00130",
+      "collection": "rhymed-offices",
+      "html_bytes": 133500,
+      "gzip_bytes": 21744
+    },
+    {
+      "id": "rhymed-offices-ch-ro-a-node-00193",
+      "collection": "rhymed-offices",
+      "html_bytes": 133127,
+      "gzip_bytes": 21580
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00274",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 132712,
+      "gzip_bytes": 18053
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00261",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 132022,
+      "gzip_bytes": 21311
+    },
+    {
+      "id": "rhymed-offices-ch-ro-p-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 129671,
+      "gzip_bytes": 22177
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00194",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 129424,
+      "gzip_bytes": 22042
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00297",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 128764,
+      "gzip_bytes": 20690
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00245",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 127250,
+      "gzip_bytes": 18165
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00187",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 127067,
+      "gzip_bytes": 17124
+    },
+    {
+      "id": "rhymed-offices-ch-ro-d-node-00103",
+      "collection": "rhymed-offices",
+      "html_bytes": 126858,
+      "gzip_bytes": 21516
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00216",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 124128,
+      "gzip_bytes": 16467
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00292",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 119401,
+      "gzip_bytes": 20363
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00097",
+      "collection": "rhymed-offices",
+      "html_bytes": 115795,
+      "gzip_bytes": 20487
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00335",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 113979,
+      "gzip_bytes": 20038
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00157",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 112198,
+      "gzip_bytes": 17199
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-2-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 110858,
+      "gzip_bytes": 16288
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00120",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 110677,
+      "gzip_bytes": 14215
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00051",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 101998,
+      "gzip_bytes": 16677
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00043",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 99886,
+      "gzip_bytes": 16760
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00303",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 98722,
+      "gzip_bytes": 13715
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00214",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 97637,
+      "gzip_bytes": 15259
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00151",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 91359,
+      "gzip_bytes": 13822
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00318",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 89083,
+      "gzip_bytes": 14360
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00062",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 87569,
+      "gzip_bytes": 14505
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00079",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 79809,
+      "gzip_bytes": 13742
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00062",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 78581,
+      "gzip_bytes": 12893
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00037",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 74623,
+      "gzip_bytes": 12261
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00085",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 73563,
+      "gzip_bytes": 12069
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00300",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 73547,
+      "gzip_bytes": 9659
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00205",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 72414,
+      "gzip_bytes": 11911
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00009",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 67895,
+      "gzip_bytes": 11666
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00219",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 65987,
+      "gzip_bytes": 9857
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00050",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 62203,
+      "gzip_bytes": 10012
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00183",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 62088,
+      "gzip_bytes": 10984
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00073",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 61265,
+      "gzip_bytes": 9621
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00201",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 58138,
+      "gzip_bytes": 9638
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00057",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 57315,
+      "gzip_bytes": 9407
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00180",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 55918,
+      "gzip_bytes": 9186
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00285",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 54077,
+      "gzip_bytes": 8706
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00171",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 52907,
+      "gzip_bytes": 8602
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00101",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 51493,
+      "gzip_bytes": 8519
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00213",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 50229,
+      "gzip_bytes": 8340
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00096",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 47760,
+      "gzip_bytes": 7855
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00424",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 46571,
+      "gzip_bytes": 7364
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00414",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 45232,
+      "gzip_bytes": 6986
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00229",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 43853,
+      "gzip_bytes": 7306
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00301",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 42387,
+      "gzip_bytes": 7009
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00221",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 42244,
+      "gzip_bytes": 7099
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00178",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 41262,
+      "gzip_bytes": 6974
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00404",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 40365,
+      "gzip_bytes": 6446
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00049",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 39665,
+      "gzip_bytes": 6559
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00046",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 39249,
+      "gzip_bytes": 6114
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00179",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 39184,
+      "gzip_bytes": 6615
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00186",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 38976,
+      "gzip_bytes": 6603
+    },
+    {
+      "id": "rhymed-offices-ch-ro-c-node-00331",
+      "collection": "rhymed-offices",
+      "html_bytes": 38740,
+      "gzip_bytes": 7233
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00319",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 38162,
+      "gzip_bytes": 6745
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00291",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 37376,
+      "gzip_bytes": 6014
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00105",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 37297,
+      "gzip_bytes": 6385
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00137",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 37205,
+      "gzip_bytes": 5352
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00251",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 33853,
+      "gzip_bytes": 5941
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00279",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 32822,
+      "gzip_bytes": 5209
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 31138,
+      "gzip_bytes": 5703
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00272",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 31135,
+      "gzip_bytes": 5121
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00335",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 29800,
+      "gzip_bytes": 5245
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00258",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 29684,
+      "gzip_bytes": 5175
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00187",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 29593,
+      "gzip_bytes": 5511
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00196",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 29430,
+      "gzip_bytes": 5205
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00265",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 29041,
+      "gzip_bytes": 5022
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00213",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 28974,
+      "gzip_bytes": 5404
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00286",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 28416,
+      "gzip_bytes": 4969
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00060",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 26937,
+      "gzip_bytes": 4962
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00067",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 26461,
+      "gzip_bytes": 5130
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00267",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 26354,
+      "gzip_bytes": 5373
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00371",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 25665,
+      "gzip_bytes": 5302
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00114",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 25483,
+      "gzip_bytes": 5149
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00361",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 25167,
+      "gzip_bytes": 4952
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00411",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 25076,
+      "gzip_bytes": 4930
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00293",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 24587,
+      "gzip_bytes": 4398
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00431",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23959,
+      "gzip_bytes": 4569
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00366",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23568,
+      "gzip_bytes": 4653
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00074",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23241,
+      "gzip_bytes": 4676
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00441",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23217,
+      "gzip_bytes": 4705
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00331",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23174,
+      "gzip_bytes": 4541
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00356",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23147,
+      "gzip_bytes": 4544
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00426",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23142,
+      "gzip_bytes": 4503
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00391",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 23096,
+      "gzip_bytes": 4823
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00326",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22925,
+      "gzip_bytes": 4938
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00218",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22843,
+      "gzip_bytes": 5228
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00268",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22562,
+      "gzip_bytes": 4388
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00325",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22529,
+      "gzip_bytes": 4645
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-9-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22518,
+      "gzip_bytes": 4605
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00044",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22167,
+      "gzip_bytes": 4253
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00100",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 22054,
+      "gzip_bytes": 4686
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00059",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21764,
+      "gzip_bytes": 4525
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00336",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21752,
+      "gzip_bytes": 4592
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00335",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21659,
+      "gzip_bytes": 4447
+    },
+    {
+      "id": "rhymed-offices-ch-ro-t-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 21457,
+      "gzip_bytes": 4699
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00406",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21146,
+      "gzip_bytes": 4585
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00421",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21052,
+      "gzip_bytes": 4258
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00401",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 21026,
+      "gzip_bytes": 4273
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00069",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20902,
+      "gzip_bytes": 4385
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00208",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20816,
+      "gzip_bytes": 4310
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00079",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20639,
+      "gzip_bytes": 4474
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00173",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20600,
+      "gzip_bytes": 4582
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00237",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20394,
+      "gzip_bytes": 4207
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00135",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20360,
+      "gzip_bytes": 4034
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00330",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20310,
+      "gzip_bytes": 4181
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00134",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20275,
+      "gzip_bytes": 4273
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00386",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20251,
+      "gzip_bytes": 4366
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00376",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 20187,
+      "gzip_bytes": 4627
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00258",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19967,
+      "gzip_bytes": 4168
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00273",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19925,
+      "gzip_bytes": 4512
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00198",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19678,
+      "gzip_bytes": 4480
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00178",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19556,
+      "gzip_bytes": 4127
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00351",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19487,
+      "gzip_bytes": 4374
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00265",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19229,
+      "gzip_bytes": 4158
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00165",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19201,
+      "gzip_bytes": 3930
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00164",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19130,
+      "gzip_bytes": 4368
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00291",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19038,
+      "gzip_bytes": 4326
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00309",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19021,
+      "gzip_bytes": 4271
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00124",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 19000,
+      "gzip_bytes": 4072
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00396",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18955,
+      "gzip_bytes": 4278
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00346",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18926,
+      "gzip_bytes": 4066
+    },
+    {
+      "id": "rhymed-offices-ch-ro-d-node-00098",
+      "collection": "rhymed-offices",
+      "html_bytes": 18836,
+      "gzip_bytes": 4387
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00341",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18780,
+      "gzip_bytes": 4045
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00359",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18662,
+      "gzip_bytes": 4383
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00140",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18564,
+      "gzip_bytes": 3937
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00381",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18481,
+      "gzip_bytes": 3987
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00436",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18467,
+      "gzip_bytes": 4077
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00278",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18434,
+      "gzip_bytes": 4037
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00344",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18240,
+      "gzip_bytes": 4021
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00354",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18196,
+      "gzip_bytes": 4033
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00129",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18109,
+      "gzip_bytes": 3878
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-2-node-00100",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18062,
+      "gzip_bytes": 4261
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00064",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18042,
+      "gzip_bytes": 4106
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00073",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 18037,
+      "gzip_bytes": 4098
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00296",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17719,
+      "gzip_bytes": 4280
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00416",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17717,
+      "gzip_bytes": 3894
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00113",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17713,
+      "gzip_bytes": 3836
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00074",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17701,
+      "gzip_bytes": 3812
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00118",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17643,
+      "gzip_bytes": 3820
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00446",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17566,
+      "gzip_bytes": 4018
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00119",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17530,
+      "gzip_bytes": 3795
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00038",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17443,
+      "gzip_bytes": 3960
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00196",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17417,
+      "gzip_bytes": 3851
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00063",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17412,
+      "gzip_bytes": 3761
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00263",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17350,
+      "gzip_bytes": 3757
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00349",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17339,
+      "gzip_bytes": 3716
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00295",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17248,
+      "gzip_bytes": 4010
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00242",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17179,
+      "gzip_bytes": 4080
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-2-node-00095",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17027,
+      "gzip_bytes": 3901
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00058",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 17000,
+      "gzip_bytes": 4099
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-3-node-00002",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16944,
+      "gzip_bytes": 3832
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-f-node-00172",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16909,
+      "gzip_bytes": 3936
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00213",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16878,
+      "gzip_bytes": 3692
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00193",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16839,
+      "gzip_bytes": 3822
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00124",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16524,
+      "gzip_bytes": 3882
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00128",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16429,
+      "gzip_bytes": 3822
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00133",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16300,
+      "gzip_bytes": 3652
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00062",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16273,
+      "gzip_bytes": 3972
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00283",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16172,
+      "gzip_bytes": 3885
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00139",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 16146,
+      "gzip_bytes": 3804
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00123",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15951,
+      "gzip_bytes": 3758
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00276",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15821,
+      "gzip_bytes": 3642
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00203",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15752,
+      "gzip_bytes": 3548
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00327",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15711,
+      "gzip_bytes": 3491
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00068",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15365,
+      "gzip_bytes": 3664
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00130",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15220,
+      "gzip_bytes": 3753
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00323",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 15180,
+      "gzip_bytes": 3660
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00312",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 14945,
+      "gzip_bytes": 3758
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-node-00271",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 13790,
+      "gzip_bytes": 3523
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00287",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 13789,
+      "gzip_bytes": 3531
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-b-node-00289",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 13532,
+      "gzip_bytes": 3656
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-7-node-00084",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 12968,
+      "gzip_bytes": 3381
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-0-node-00280",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 12480,
+      "gzip_bytes": 3422
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00144",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 12313,
+      "gzip_bytes": 3384
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00283",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 12230,
+      "gzip_bytes": 3226
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00247",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 12114,
+      "gzip_bytes": 3367
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00218",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 11953,
+      "gzip_bytes": 3132
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00116",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 11834,
+      "gzip_bytes": 3343
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-i-node-00315",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 11834,
+      "gzip_bytes": 3327
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00079",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 11612,
+      "gzip_bytes": 3208
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00138",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10451,
+      "gzip_bytes": 2977
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-5-node-00364",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10305,
+      "gzip_bytes": 2980
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00309",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10282,
+      "gzip_bytes": 3001
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00314",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10233,
+      "gzip_bytes": 2903
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-8-h-node-00211",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10204,
+      "gzip_bytes": 2956
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-4-node-00145",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10183,
+      "gzip_bytes": 2910
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00320",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 10116,
+      "gzip_bytes": 2904
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00317",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 9948,
+      "gzip_bytes": 2892
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-1-node-00078",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 8871,
+      "gzip_bytes": 2769
+    },
+    {
+      "id": "rhymed-offices-ch-ro-y-node-00002",
+      "collection": "rhymed-offices",
+      "html_bytes": 5594,
+      "gzip_bytes": 1936
+    },
+    {
+      "id": "humberts-antiphonal-ch-d-6-node-00300",
+      "collection": "humberts-antiphonal",
+      "html_bytes": 3743,
+      "gzip_bytes": 1569
+    }
+  ]
+}

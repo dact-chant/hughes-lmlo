@@ -1,0 +1,38 @@
+{{ define "main" }}
+<header class="page-heading">
+  <p class="eyebrow">Converted source corpus</p>
+  {{ if .Params.collection }}
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.collection_description }}</p>
+    {{ if eq .Params.collection "manuscript-reference-index" }}<p><a href="{{ "saints/" | relURL }}">Saints and feasts by name</a> · <a href="{{ "saints/calendar/" | relURL }}">By calendar date</a></p>{{ end }}
+  {{ else }}
+    <h1>Browse the corpus</h1>
+    <p>Choose a collection. Detail pages include source-member citations, byte and line offsets, checksums, and readable previews.</p>
+  {{ end }}
+</header>
+{{ if .Params.collection }}
+  {{ $pages := (where .RegularPagesRecursive "Params.reference_heading" "ne" true).ByParam "natural_sort_key" }}
+  {{ $paginator := .Paginate $pages 100 }}
+  <p class="result-meta browse-summary">{{ len $pages }} entries · page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</p>
+  <ol class="browse-list">
+    {{ range $paginator.Pages }}
+      <li class="result-card">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p class="result-meta">{{ .Params.record_kind }} · {{ .Params.source_member }} · lines {{ .Params.source_line_start }}–{{ .Params.source_line_end_inclusive }}</p>
+      </li>
+    {{ end }}
+  </ol>
+  {{ if gt $paginator.TotalPages 1 }}
+    <nav aria-label="Browse pages">
+      {{ template "_internal/pagination.html" . }}
+    </nav>
+  {{ end }}
+{{ else }}
+  <ul class="collection-grid browse-collections">
+    <li class="collection-card"><h2><a href="{{ "browse/manuscript-sources/" | relURL }}">Manuscript sources</a></h2><p>EndRec-delimited manuscript database blocks.</p></li>
+    <li class="collection-card"><h2><a href="{{ "browse/manuscript-reference-index/" | relURL }}">Manuscript name index</a></h2><p>Candidate feast-name and reference rows.</p></li>
+    <li class="collection-card"><h2><a href="{{ "browse/humberts-antiphonal/" | relURL }}">Humbert's Antiphonal</a></h2><p>Top-level occasions and their source content.</p></li>
+    <li class="collection-card"><h2><a href="{{ "browse/rhymed-offices/" | relURL }}">Rhymed offices</a></h2><p>Top-level office records and their source content.</p></li>
+  </ul>
+{{ end }}
+{{ end }}

@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="eyebrow">Andrew Hughes · Searchable research collection</p>
+  <h1>Late Medieval Liturgical Offices</h1>
+  <p class="hero-copy">Explore the converted manuscript-source data and primary chant collections from Andrew Hughes' LMLO source disks.</p>
+  <p class="prototype-note">Published with permission from the Pontifical Institute for Medieval Studies. See <a href="{{ "about/" | relURL }}">About this collection</a> for sources and editorial conventions.</p>
+  <a class="button-link" href="{{ "search/" | relURL }}">Search the collection</a>
+  <a class="button-link button-secondary" href="{{ "records/" | relURL }}">Browse records</a>
+</section>
+
+<section class="collection-grid" aria-labelledby="collections-title">
+  <h2 id="collections-title">Explore the collections</h2>
+  <article class="collection-card">
+    <h3><a href="{{ "browse/manuscript-sources/" | relURL }}">Manuscript sources</a></h3>
+    <p>Database record blocks with their original source order and record boundaries.</p>
+  </article>
+  <article class="collection-card">
+    <h3><a href="{{ "browse/manuscript-reference-index/" | relURL }}">Manuscript name index</a></h3>
+    <p>Candidate feast-name and reference rows from the source index file.</p>
+  </article>
+  <article class="collection-card">
+    <h3><a href="{{ "browse/humberts-antiphonal/" | relURL }}">Humbert's Antiphonal</a></h3>
+    <p>Top-level occasions, including service and chant notation in source passages.</p>
+  </article>
+  <article class="collection-card">
+    <h3><a href="{{ "browse/rhymed-offices/" | relURL }}">Rhymed offices</a></h3>
+    <p>Top-level office records with repertoire and manuscript context.</p>
+  </article>
+</section>
+{{ end }}

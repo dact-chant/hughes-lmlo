@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+/public/
+/public-pages/
+/.hugo_build.lock
+__pycache__/
+/resources/
+/static/search/
+/static/vendor/flexsearch.bundle.module.min.mjs
+/content/records/generated/
+/data/phase3/generated-search-documents.json
+/data/phase4/generated-search-documents.json

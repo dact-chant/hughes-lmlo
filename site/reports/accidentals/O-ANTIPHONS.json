@@ -1,0 +1,401 @@
+[
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00302",
+    "label": "o sapiencia que ex ore altissimi",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 120476,
+          "byte_end_exclusive": 120477
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fe--d--ed--cd--d---d---d---e--d---d--d--d--ef---de--d--c---ed--ad--d---d---e--d---e--d---d---e--d---e--f--ghg-hijh---hg--h--g--f--e---f--g--ed---f--dc--c---cf--f---f---d--ed--cd---dca---cd--f---e--c--ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 151,
+          "payload_end_exclusive": 152,
+          "source": {
+            "byte_start": 120476,
+            "byte_end_exclusive": 120477
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 13,
+          "syllable_index": 0,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00303",
+    "label": "o adonai et dux domus israel",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 121207,
+          "byte_end_exclusive": 121208
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fd--ed--cd--d---d---d---e--fd---e--d--c---d---d--d--d---d---e--d---e--d---e--d---d--e--d--ef--ghg-hijh---hg---h--g---f---f--e---f--g---ed--fe--c---cf--f---f---fe--d--ed--cd---dca---d---c--d--fe---c--ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 132,
+          "payload_end_exclusive": 133,
+          "source": {
+            "byte_start": 121207,
+            "byte_end_exclusive": 121208
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 12,
+          "syllable_index": 3,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00304",
+    "label": "o radix iesse qui stas in",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 121961,
+          "byte_end_exclusive": 121962
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fd--ed---cd--d---d---d---d---e--d---ef--de--d--c---d--ad---d---d--d--e--d---e--d---e---f--ghg-hijh---hg---h--g---f--fe--df--fe--c---cf--f---f---fe--d--ed--cd---dca---c---d--fe---c--ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 139,
+          "payload_end_exclusive": 140,
+          "source": {
+            "byte_start": 121961,
+            "byte_end_exclusive": 121962
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 13,
+          "syllable_index": 0,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00305",
+    "label": "o clavis david et sceptrum domus",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 122682,
+          "byte_end_exclusive": 122683
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fd--ed---cd--d---d---de--d---e--fd---e--d--c---d---ad--d--d---d---e--d---ef--ghg-hijh---h--g---f---fe--df---f--dedc--c---cf--f---f---fe--d---e--d---dc---d--f---f--dedc--c---cf--f--fe---d---ed--cd--dca---cd---fe--c---ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 119,
+          "payload_end_exclusive": 120,
+          "source": {
+            "byte_start": 122682,
+            "byte_end_exclusive": 122683
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 11,
+          "syllable_index": 0,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00306",
+    "label": "o oriens splendor lucis eterne et",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 123428,
+          "byte_end_exclusive": 123429
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fded--cd--d---de--d---d--ef---de--d--c---d---ad---d--e--f--ghg-hijh---h--g---fe---df--f--dedc--c---cf--f--fe---d---ed--cd--dca---cd---fe--c---ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 90,
+          "payload_end_exclusive": 91,
+          "source": {
+            "byte_start": 123428,
+            "byte_end_exclusive": 123429
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 7,
+          "syllable_index": 2,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00307",
+    "label": "o rex gencium et desideratus earum",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 124075,
+          "byte_end_exclusive": 124076
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fd---ed--dc--d---d---d--d--d--d--ef---de--d--c---d--ad--d---e--d--ef--ghg-hijh---hg---h--g---f--fe--df---fe--c---cf--f---fe--d---ed--cd--dca---c---d---f--e---c--ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 104,
+          "payload_end_exclusive": 105,
+          "source": {
+            "byte_start": 124075,
+            "byte_end_exclusive": 124076
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 7,
+          "syllable_index": 2,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00308",
+    "label": "o emmanuel rex et legifer noster",
+    "pitches_b": [
+      {
+        "name": "Bb4",
+        "letter": "B",
+        "display_octave": 4,
+        "volpiano": "j",
+        "alteration": -1,
+        "uninflected_name": "B4",
+        "accidental_source": {
+          "byte_start": 124702,
+          "byte_end_exclusive": 124703
+        }
+      }
+    ],
+    "rendering": {
+      "status": "pitch_preview",
+      "volpiano": "1---dffe---fd--ed--dc--d---d---d---d--ef--de---d--c---d--ad--de--d--d---e--f--ghg-hijh---h---g--f--fe---df--fe--c---cf--f---fe---d--ed--cd---dca---c--d--f---fe--c---ef--d",
+      "reasons": [],
+      "source_final": "D",
+      "display_final": "D4",
+      "octave_policy": "final placed in octave 4 for modern display; not a source octave",
+      "omitted_gestures": [
+        "plica/quilisma shape",
+        "clef shape",
+        "articulation and incise shape"
+      ],
+      "font_reference": "Fabian Weber, Volpiano Basic 6.01 character chart; Cantus Volpiano Protocols (hyphens)",
+      "claim": "encoded pitch-name preview, not manuscript neume reconstruction or performance edition",
+      "accidental_reading": "B-sign reading: flat and square-B signs govern subsequent B pitches until the next sign in this block. Displayed accidentals are placed beside affected notes; original sign positions are retained in technical inspection. Implicit performance accidentals are not inferred."
+    },
+    "accidentals": {
+      "status": "applied",
+      "policy": "forward_b_signs_single_register_untransposed",
+      "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817",
+      "signs": [
+        {
+          "kind": "accidental",
+          "encoded": "<",
+          "payload_start": 100,
+          "payload_end_exclusive": 101,
+          "source": {
+            "byte_start": 124702,
+            "byte_end_exclusive": 124703
+          },
+          "identity": "flat",
+          "interpretation": "B-flat",
+          "word_index": 7,
+          "syllable_index": 1,
+          "placement": "inline",
+          "reference": "CHAP-7.V2 §702; CHAP-8.V2 §§816–817"
+        }
+      ]
+    }
+  }
+]

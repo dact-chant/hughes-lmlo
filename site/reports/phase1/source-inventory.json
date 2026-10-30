@@ -1,0 +1,1709 @@
+{
+  "schemaVersion": 1,
+  "scope": "source-disks",
+  "zipArchiveCount": 46,
+  "zipMemberCount": 80,
+  "uncompressedArchiveBytes": 7375296,
+  "archives": [
+    {
+      "path": "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP",
+      "sha256": "93236429308bb002bc8fb7c94786d49e40ee360afe6adf3d603a2ff4e981ed38",
+      "archiveBytes": 637627,
+      "members": [
+        {
+          "name": "CH-D-0.40",
+          "size": 127996,
+          "compressedSize": 41585,
+          "crc32": "84427e9c",
+          "sha256": "35155e2435745ed4b2a3d055e48c6ec431462caf9122ec0bdd8803b4746dfae1"
+        },
+        {
+          "name": "CH-D-1.40",
+          "size": 125551,
+          "compressedSize": 41217,
+          "crc32": "ba3be7fc",
+          "sha256": "c22aa045486a68db48ed09419d7a64f96c1edf0aff2642cd044261a5df15515f"
+        },
+        {
+          "name": "CH-D-2.40",
+          "size": 64196,
+          "compressedSize": 22178,
+          "crc32": "ed897537",
+          "sha256": "75bfb6f9a844f6010eb93e030558826bc98180d2a2c889359ed2b89f52e4e2d3"
+        },
+        {
+          "name": "CH-D-3.40",
+          "size": 110084,
+          "compressedSize": 35952,
+          "crc32": "5ed31020",
+          "sha256": "1f527980235eac2eff2a7b7421cd21c3501f5635fb3e45e5a1914c4161119be3"
+        },
+        {
+          "name": "CH-D-4.40",
+          "size": 63831,
+          "compressedSize": 22465,
+          "crc32": "553d38fe",
+          "sha256": "0e92ab1241fd6c6fa355ebb8faefc85824d1f5f3c54d1e1c982008760d252ae2"
+        },
+        {
+          "name": "CH-D-5.40",
+          "size": 245046,
+          "compressedSize": 80518,
+          "crc32": "54041f17",
+          "sha256": "33fb86f0a5e8f90f0a2aeedef90a7bc21ba2ab714cf71e3d067dff7226ad1c53"
+        },
+        {
+          "name": "CH-D-6.40",
+          "size": 124687,
+          "compressedSize": 39597,
+          "crc32": "937a9f4d",
+          "sha256": "7e08df6b12dfa53bef8fc5199e64e050fcccb5b34a1912ed558190da04f6c523"
+        },
+        {
+          "name": "CH-D-7.40",
+          "size": 234202,
+          "compressedSize": 76839,
+          "crc32": "83973d5b",
+          "sha256": "0757ac52aabd34af1fa80397dc66d1430153a89b17021e89b5b9cbd415ad3700"
+        },
+        {
+          "name": "CH-D-8-@.40",
+          "size": 206926,
+          "compressedSize": 70054,
+          "crc32": "79dc5b52",
+          "sha256": "18207f463659ef40aa29060a05565d3fde968781b55113873965a9d25e976c71"
+        },
+        {
+          "name": "CH-D-8-B.40",
+          "size": 155665,
+          "compressedSize": 51782,
+          "crc32": "37e68a41",
+          "sha256": "60d8257ca631b2b0207435a4923175a0519e1be5e96b766e56c4c1aba231ee96"
+        },
+        {
+          "name": "CH-D-8-F.40",
+          "size": 115063,
+          "compressedSize": 39194,
+          "crc32": "33084849",
+          "sha256": "c9e37d532da0fa85513730861772d165dfc97067f92e964dabdd645aba4fb08d"
+        },
+        {
+          "name": "CH-D-8-H.40",
+          "size": 124607,
+          "compressedSize": 44189,
+          "crc32": "f12dd58c",
+          "sha256": "ec579c92efc8eae2e37a283f20c3abd5ca7a7371d27d6f1440b3d6e3d42a34e3"
+        },
+        {
+          "name": "CH-D-8-I.40",
+          "size": 186809,
+          "compressedSize": 62468,
+          "crc32": "6b4f171a",
+          "sha256": "9e3b196a74b2c6b6d57d34d72cbe8e79928440a0237056340aae4952326a4441"
+        },
+        {
+          "name": "CH-D-9.40",
+          "size": 20886,
+          "compressedSize": 8231,
+          "crc32": "0624f6a8",
+          "sha256": "9be854b4087d7a03d5b115debc0d701d2d2e8bf593dc58e3b69762a866fee450"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 14,
+      "uncompressedBytes": 1905549
+    },
+    {
+      "path": "CHANTS/LONGWRDS/CH-D-LWD.ZIP",
+      "sha256": "c6d034baa9ea3d18fc22dcea7d86cd787bec279d511b379ad0650579711c2c6e",
+      "archiveBytes": 12071,
+      "members": [
+        {
+          "name": "CH-D-LWD.SRT",
+          "size": 38984,
+          "compressedSize": 11949,
+          "crc32": "34555481",
+          "sha256": "82b6e35ab1eb56f603b3bd7cd4db2f88acec6c747030299c7866ef17d117dc4c"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 38984
+    },
+    {
+      "path": "CHANTS/LONGWRDS/CH-D-MEL.ZIP",
+      "sha256": "312d156c18985933ffd0b5d559a314a22eda9f2f967540390002a45f3af33687",
+      "archiveBytes": 6178,
+      "members": [
+        {
+          "name": "CH-D-MEL.SRT",
+          "size": 18593,
+          "compressedSize": 6056,
+          "crc32": "3f0e61f0",
+          "sha256": "5ff614a88c493e1735223448ee2a75eddcbd2e736878fde142622471c093bde2"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 18593
+    },
+    {
+      "path": "CHANTS/LONGWRDS/RO-LWD.ZIP",
+      "sha256": "deaafa5abcfc3a829251762389d28ae19ddb63c1492a579e57fae1407315277c",
+      "archiveBytes": 22955,
+      "members": [
+        {
+          "name": "LWD.V41",
+          "size": 62907,
+          "compressedSize": 22843,
+          "crc32": "21f96f05",
+          "sha256": "42f5c2782ab662315a7fef0eee3ef6d4a40162fe8d5165d6599721dc5b69047d"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 62907
+    },
+    {
+      "path": "CHANTS/LONGWRDS/RO-MEL.ZIP",
+      "sha256": "f77952cfa03b4e477e2d663e50441f7998ce5a67f10068eca4cd7395440b94c3",
+      "archiveBytes": 17718,
+      "members": [
+        {
+          "name": "MEL.V41",
+          "size": 47670,
+          "compressedSize": 17606,
+          "crc32": "a214ceb3",
+          "sha256": "84076ba84b0805e0920323ec948db2fa98af4c96cba951bed02d33bd02b2c644"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 47670
+    },
+    {
+      "path": "CHANTS/RHYMED.OFF/ROCHANTS.ZIP",
+      "sha256": "b94d34fe0079844d2a265ea379e27d3c9843506ae80c3671ba7e0ef89669b690",
+      "archiveBytes": 733042,
+      "members": [
+        {
+          "name": "CH-RO-A.V41",
+          "size": 166348,
+          "compressedSize": 62983,
+          "crc32": "0bbb7d9f",
+          "sha256": "f3425e8ae74555cf23a0d49b07d11109663293f4ee6f75a44dd5d64257050c8c"
+        },
+        {
+          "name": "CH-RO-B.V41",
+          "size": 102831,
+          "compressedSize": 38485,
+          "crc32": "0809e2bb",
+          "sha256": "e6e9910229c82a6c0c5da7ebd090380f1d5e5f9b676bb42c31d782b0b11ddbf0"
+        },
+        {
+          "name": "CH-RO-C.V41",
+          "size": 238112,
+          "compressedSize": 88816,
+          "crc32": "a1d530ff",
+          "sha256": "628619a5bc637d6e47ec2403cf96ae0396f7ea72a04aac0af099d94a7e075c97"
+        },
+        {
+          "name": "CH-RO-D.V41",
+          "size": 66634,
+          "compressedSize": 24043,
+          "crc32": "21e08bb1",
+          "sha256": "56d0c139472a6399417015e1b210087de8ff71e70ec3a6e4b44a39cf287b9e66"
+        },
+        {
+          "name": "CH-RO-E.V41",
+          "size": 139066,
+          "compressedSize": 52124,
+          "crc32": "6cd4f161",
+          "sha256": "f4e23e7e3d09af9ffd0eb1beb36a0fd728e13a5dfcfc803d0813eaae776c6e67"
+        },
+        {
+          "name": "CH-RO-F.V41",
+          "size": 38176,
+          "compressedSize": 15166,
+          "crc32": "0a430533",
+          "sha256": "a9ba177c151953f2090d7939a8c17e7b3cf7b600721546b69f527b9ebfd2f778"
+        },
+        {
+          "name": "CH-RO-G.V41",
+          "size": 87855,
+          "compressedSize": 32451,
+          "crc32": "7bc19c00",
+          "sha256": "882309a3b7dd2cb4fef188e0a929f3488a630e2ff9d4e3796f104dd186c96f5d"
+        },
+        {
+          "name": "CH-RO-H.V41",
+          "size": 88366,
+          "compressedSize": 32874,
+          "crc32": "e04f79aa",
+          "sha256": "9e10da83908e0d9482f74e21c23e6a6eb416ba9785d223db1fe35375fb633ee1"
+        },
+        {
+          "name": "CH-RO-IK.V41",
+          "size": 92549,
+          "compressedSize": 35533,
+          "crc32": "ebac53cf",
+          "sha256": "47db6bceb1d064637b3bcd29ce687d751d690d0f84c089faeb7b2aec2aca848e"
+        },
+        {
+          "name": "CH-RO-L.V41",
+          "size": 110819,
+          "compressedSize": 40295,
+          "crc32": "f11cd9f0",
+          "sha256": "f9c65e9625b6c72c1f305c403de3aa0443640727298625dee5ce067cfb478b06"
+        },
+        {
+          "name": "CH-RO-O.V41",
+          "size": 125859,
+          "compressedSize": 46613,
+          "crc32": "e5077ee2",
+          "sha256": "1d70b3f38d8631969bde1cf0832ada1582c35c3a5a66fb2cd47d36dd0b8ba83b"
+        },
+        {
+          "name": "CH-RO-P.V41",
+          "size": 13758,
+          "compressedSize": 5509,
+          "crc32": "9b171924",
+          "sha256": "8a0934ce4acc9708624ef9c98168ada0894a82c2c0f06a15ff6273e268f06743"
+        },
+        {
+          "name": "CH-RO-S.V41",
+          "size": 171996,
+          "compressedSize": 65500,
+          "crc32": "5effbf38",
+          "sha256": "86b7b4f6b289a475283adf9fb52210d59652525db1af1ef028b54e57c192dc6c"
+        },
+        {
+          "name": "CH-RO-T.V41",
+          "size": 146712,
+          "compressedSize": 53986,
+          "crc32": "e74151be",
+          "sha256": "66b07867c1fbe96bc6395ec448d34a4b360858095669b4aadf23283381e6f5b2"
+        },
+        {
+          "name": "CH-RO-X.V41",
+          "size": 250892,
+          "compressedSize": 88884,
+          "crc32": "b8f2f18b",
+          "sha256": "752c7133d3561f78070f380c5fc2b3a22693d3c5d6eac0bf25a1278ed4cd981d"
+        },
+        {
+          "name": "CH-RO-Y.V41",
+          "size": 131883,
+          "compressedSize": 48188,
+          "crc32": "05ef554f",
+          "sha256": "fc91e38e5594d8811af899ad85dd65609b18e17a5b3ac7c2a48399504675581b"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 16,
+      "uncompressedBytes": 1971856
+    },
+    {
+      "path": "LMLO1/CHAP-1-1.ZIP",
+      "sha256": "9d8412f826a95be0744e7d7580b6d45dd4b501b09e050bbae05019ccd2a08d95",
+      "archiveBytes": 5971,
+      "members": [
+        {
+          "name": "CHAP-1.ASC",
+          "size": 14389,
+          "compressedSize": 5853,
+          "crc32": "2dabe195",
+          "sha256": "cda424d2db2cf222b2222d6e62ed1f3a91021540407763e924e68846d5b4bd08"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 14389
+    },
+    {
+      "path": "LMLO1/CHAP-1-3.ZIP",
+      "sha256": "24e48b48dc382dea5de774c7ce26faec2172e6c36263377be6e76b2179a89213",
+      "archiveBytes": 8967,
+      "members": [
+        {
+          "name": "CHAP-3.ASC",
+          "size": 22913,
+          "compressedSize": 8849,
+          "crc32": "7901216f",
+          "sha256": "7982aee3a42cdb5c1a66c352337df9b1b86f9847310c5fc994301fe755bbe1aa"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 22913
+    },
+    {
+      "path": "LMLO1/CHAP-1-4.ZIP",
+      "sha256": "1b930f6adfe2ed9269ca3bd323a71e0962233e554ad26436a9ec6b22748f70c8",
+      "archiveBytes": 9826,
+      "members": [
+        {
+          "name": "CHAP-4.ASC",
+          "size": 25548,
+          "compressedSize": 9708,
+          "crc32": "6673e7ea",
+          "sha256": "d29ffdd7484b37af13d5a285d704588c7302df8252fc06623e61856c4a604854"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 25548
+    },
+    {
+      "path": "LMLO1/CHAP-1-5.ZIP",
+      "sha256": "9a64f3d51b607bf58efbbc002ae9c9d6e90c74c94bc23d4cd86a1a6efb7d551e",
+      "archiveBytes": 7857,
+      "members": [
+        {
+          "name": "CHAP-5.ASC",
+          "size": 19546,
+          "compressedSize": 7739,
+          "crc32": "19d630ad",
+          "sha256": "4144bfc143a16852bafdfc413acc5de7965cf16144ebb3512004550f5f6e8f67"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 19546
+    },
+    {
+      "path": "LMLO1/CHAP-1-9.ZIP",
+      "sha256": "6295a63bb9e00c5ec24fa3761e51f50377fefae6e2e3e545538478b975aceba7",
+      "archiveBytes": 15662,
+      "members": [
+        {
+          "name": "CHAP-9.ASC",
+          "size": 43582,
+          "compressedSize": 15544,
+          "crc32": "0c6e0d88",
+          "sha256": "b97d3e85e10930407b9efed7886359f058d1080fcd6ca5ddf864bce76e3bfd93"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 43582
+    },
+    {
+      "path": "LMLO2/BOOK/AFTERWRD.ZIP",
+      "sha256": "9daed0422fc86908b3a853850e774411cbe081eeac695a9b8a48f2375bd5c00f",
+      "archiveBytes": 2495,
+      "members": [
+        {
+          "name": "AFTERWRD.V2",
+          "size": 5020,
+          "compressedSize": 2375,
+          "crc32": "0875db4b",
+          "sha256": "29f54c12d19e5d5b63d784d248cd26e8db8c65cff89b98898e8f2d6215f16ae4"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 5020
+    },
+    {
+      "path": "LMLO2/BOOK/APPNDCS2.ZIP",
+      "sha256": "2e2416b6a054e7773ad64175ef5635c53d09414466616cf3011df14ad36b3867",
+      "archiveBytes": 109458,
+      "members": [
+        {
+          "name": "APP-7-13.ASC",
+          "size": 66264,
+          "compressedSize": 24622,
+          "crc32": "1c6b2b38",
+          "sha256": "08c94c379cf035e3fdc86300580e177706bb02875b86d8e7aa7ba84fff3beb34"
+        },
+        {
+          "name": "APP-INTR.ASC",
+          "size": 3513,
+          "compressedSize": 1595,
+          "crc32": "07678366",
+          "sha256": "7291239e59f34690f31b7e9f531852e3c3be3c1cd36b064f18c164e4ad045b4f"
+        },
+        {
+          "name": "FSTNAMES.ASC",
+          "size": 5091,
+          "compressedSize": 1792,
+          "crc32": "f76a8581",
+          "sha256": "8c8d045a12e2a74a43ccfcc04ad45bb69a5db0dd4a7377d0997e307f3f368766"
+        },
+        {
+          "name": "KALENDAR.ASC",
+          "size": 27142,
+          "compressedSize": 11051,
+          "crc32": "15df72eb",
+          "sha256": "38db6ae56233c58ccc8021cfd3dbdfa829eec0929a8f212ae978c6d151a2b65e"
+        },
+        {
+          "name": "LIT-YEAR.ASC",
+          "size": 14427,
+          "compressedSize": 4908,
+          "crc32": "debea008",
+          "sha256": "7b7ac8058ffe46cc938e57a925dbb7100808f98a4bf8a6414552d216df63c00b"
+        },
+        {
+          "name": "MSS-NDXS.ASC",
+          "size": 92856,
+          "compressedSize": 34840,
+          "crc32": "ef22946b",
+          "sha256": "392fd1d1570bc3d13560ec3ae1275a39fbe986f2de3afd84e6f83ef98e8382c2"
+        },
+        {
+          "name": "SOURCES.ASC",
+          "size": 105969,
+          "compressedSize": 29930,
+          "crc32": "5b7f7f93",
+          "sha256": "e3a54e5574ddda5eb2b3c1ce2a6e7e834c9066fbba64cf72f9f2dec26d8cf29f"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 7,
+      "uncompressedBytes": 315262
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-1.ZIP",
+      "sha256": "9c7b7eb26022bfe05569692d13875b87601554eab55daac6d6f10c1561c9aeb7",
+      "archiveBytes": 8407,
+      "members": [
+        {
+          "name": "CHAP-1.V2",
+          "size": 21605,
+          "compressedSize": 8291,
+          "crc32": "fd5779d5",
+          "sha256": "6e171d13386fa3688a7f5cba657a2be0f439f36f08b4233a1c1bb7a2fc387137"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 21605
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-2.ZIP",
+      "sha256": "f7537ceda79cc168639e6519359d17841027f4dafb32eb7980634ed8dd478fa1",
+      "archiveBytes": 9030,
+      "members": [
+        {
+          "name": "CHAP-2.V2",
+          "size": 23858,
+          "compressedSize": 8914,
+          "crc32": "fb8aede9",
+          "sha256": "1295183312584934e591aed2e9543485e3f8f0410b398572de95a7bad15e8f82"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 23858
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-3.ZIP",
+      "sha256": "707dee592572601c55049f9098c1727dec7aa19181aa082bafe578c224c9ca4e",
+      "archiveBytes": 46561,
+      "members": [
+        {
+          "name": "CHAP-3.V2",
+          "size": 129101,
+          "compressedSize": 46445,
+          "crc32": "af97f412",
+          "sha256": "9dd6aa1f814250eed37222f4f353db4174be52d7f617837e17dd915363d1842d"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 129101
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-4.ZIP",
+      "sha256": "e86d83821e121c67aaa019d0bee6273bd3583907e47c4e118de3d4d3e5360ef8",
+      "archiveBytes": 10326,
+      "members": [
+        {
+          "name": "CHAP-4.V2",
+          "size": 26386,
+          "compressedSize": 10210,
+          "crc32": "d0812e8d",
+          "sha256": "b5a7ded4da68706d5b109eff7fa4a30152b3a8d17194c7ba68cbd79b484fb83d"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 26386
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-5.ZIP",
+      "sha256": "bc3d96a81fdf9b9524d2bc75f9a13e6edd444a783152e932aa4f5ac2187546e2",
+      "archiveBytes": 13984,
+      "members": [
+        {
+          "name": "CHAP-5.V2",
+          "size": 38879,
+          "compressedSize": 13868,
+          "crc32": "4f52c616",
+          "sha256": "879c4d519f539f1b64992baf4727f760ca74fb219af6bfc794f32111e8ae7db9"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 38879
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-6.ZIP",
+      "sha256": "e263c9ca5c1407b9a6aedb3cec5de68301ba00745efd21be287c91a188f59ace",
+      "archiveBytes": 16316,
+      "members": [
+        {
+          "name": "CHAP-6.V2",
+          "size": 44139,
+          "compressedSize": 16200,
+          "crc32": "5e9221c3",
+          "sha256": "b37c9e9d5fd888692c1d5af61ecd8a4e8f9f1773bae1db0f196777b9c51e223e"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 44139
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-7.ZIP",
+      "sha256": "e457a3bd33c84a16eb247f259c2242c17efe50b2542627631da07af75b4b90a0",
+      "archiveBytes": 14211,
+      "members": [
+        {
+          "name": "CHAP-7.V2",
+          "size": 39032,
+          "compressedSize": 14095,
+          "crc32": "607494bc",
+          "sha256": "11f5444ae6d138acbf773025f6b30d7e8ce8950c27da2f94f9a2701e495fe9ad"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 39032
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-8.ZIP",
+      "sha256": "1410f44fb2a729027a586015e501678dbbb29fa8781b9e0114d79dab31f9af2d",
+      "archiveBytes": 17713,
+      "members": [
+        {
+          "name": "CHAP-8.V2",
+          "size": 49369,
+          "compressedSize": 17597,
+          "crc32": "bbcf118c",
+          "sha256": "0c1e95f8a639c06e9def49923519ea6a2872bd08c3140a9787c7fb3966bab12e"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 49369
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-2-9.ZIP",
+      "sha256": "6567c69c4652f954a9c3cb4731c6dd2a956ad6f86309c28c176dcdd4000ff6ed",
+      "archiveBytes": 5929,
+      "members": [
+        {
+          "name": "CHAP-9.V2",
+          "size": 14550,
+          "compressedSize": 5813,
+          "crc32": "cef01d51",
+          "sha256": "4e5a0d3d509efdffcd3df79e71776cdc02db64c6bcb289c91590e1b99f1beece"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 14550
+    },
+    {
+      "path": "LMLO2/BOOK/CHAP-210.ZIP",
+      "sha256": "98bf78fa3a6ed7aece293f30d14e14bd351452ba970f9028e93470d3dad51da7",
+      "archiveBytes": 8781,
+      "members": [
+        {
+          "name": "CHAP-10.V2",
+          "size": 21605,
+          "compressedSize": 8663,
+          "crc32": "ac69330c",
+          "sha256": "0a7149b17e3b62b56e0f55794c8dd0e2098d4e47641334d856ca27f6f3c91bb7"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 21605
+    },
+    {
+      "path": "LMLO2/BOOK/HLISTS2.ZIP",
+      "sha256": "9f52df838df2ec36fd67110839e0d069f810c7a984f682c8405a73fe36a5a57a",
+      "archiveBytes": 22421,
+      "members": [
+        {
+          "name": "HLIST.V2",
+          "size": 56498,
+          "compressedSize": 22307,
+          "crc32": "78335f22",
+          "sha256": "c9092cea185c5f442907777d70cf1db0d3515e7b65a26f83d4965b6a3a88f04a"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 56498
+    },
+    {
+      "path": "LMLO2/BOOK/INTRO-2.ZIP",
+      "sha256": "66184ab805e3735338d527fb366c0577cbe1c2af60d8c781cba7b4f278ab3872",
+      "archiveBytes": 7114,
+      "members": [
+        {
+          "name": "INTRO.V2",
+          "size": 17523,
+          "compressedSize": 7000,
+          "crc32": "f0d2ff61",
+          "sha256": "784331bf5d02c75a260b0a945c3a906629256bef978c7b312809493acd175c27"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 17523
+    },
+    {
+      "path": "LMLO2/BOOK/LMO2BIBL.ZIP",
+      "sha256": "06e8fa281fb5562c3f72bd6520a030ff85b084bf9ae7b1d8447c1ce4392bd9aa",
+      "archiveBytes": 33311,
+      "members": [
+        {
+          "name": "LMO2BIBL.ASC",
+          "size": 92642,
+          "compressedSize": 33189,
+          "crc32": "e37bd53f",
+          "sha256": "78604130b67da7f789c0f1ea039e6ea6199b2afe1f88863a5789424446ea2d2e"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 92642
+    },
+    {
+      "path": "LMLO2/BOOK/PREFACE2.ZIP",
+      "sha256": "853f4ce60d43969789283ecf4c83638327563022bbd44388b830dc0906244924",
+      "archiveBytes": 4055,
+      "members": [
+        {
+          "name": "PREFACE.V2",
+          "size": 9376,
+          "compressedSize": 3937,
+          "crc32": "64bbc048",
+          "sha256": "c0f88d5d835d8a8a784c6d8612ce8debb574ddd1a4142d86fe06ed3f4d06da38"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 9376
+    },
+    {
+      "path": "LMLO2/BOOK/QRG2.ZIP",
+      "sha256": "86284fbe7041464a15ed74904eae665e33d069a9d7b2d3f3a5df014c30607f19",
+      "archiveBytes": 15443,
+      "members": [
+        {
+          "name": "QRG.V2",
+          "size": 52494,
+          "compressedSize": 15333,
+          "crc32": "5890a5d3",
+          "sha256": "7646d54c0e4f956dbe05ba8c690ba6b5633b19792e4fd7336d3953df005389ca"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 52494
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-0000.ZIP",
+      "sha256": "9f81a4904bffda6f8550f477d5c4f51c3a7086749d59ae7480b4f027e1610415",
+      "archiveBytes": 18476,
+      "members": [
+        {
+          "name": "MSS-0000.ASC",
+          "size": 63800,
+          "compressedSize": 18354,
+          "crc32": "fe45e155",
+          "sha256": "c42aee1d942d8ee86be418f19f4184abc25450ceb087a9923c0c439db517abc4"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 63800
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-ABCD.ZIP",
+      "sha256": "07ac85d01b2b4f359652334251de975b23f0d8ef97a4a9a0fc8bb27f664460b2",
+      "archiveBytes": 50688,
+      "members": [
+        {
+          "name": "MSS-ABCD.34S",
+          "size": 158073,
+          "compressedSize": 50566,
+          "crc32": "b1c8e7c3",
+          "sha256": "f1439c985f9ab8177c505391cb511285c756b486bce95349a979d733f67941e2"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 158073
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-EA-Z.ZIP",
+      "sha256": "537cf9601dc8219e6a0a48662d6cf887a7cfc8034a5d0b94872f01a26ed5dd6a",
+      "archiveBytes": 35536,
+      "members": [
+        {
+          "name": "MSS-EA-Z.34S",
+          "size": 97522,
+          "compressedSize": 35414,
+          "crc32": "de4063a8",
+          "sha256": "8d849cf21b1816915681697541681065894f882726af43ae5dbb01872f8aa96c"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 97522
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-ECLO.ZIP",
+      "sha256": "cdeb9a0e44f48792b5a386021f569181e91c7ab2084ea63a85192a0b409e4cc6",
+      "archiveBytes": 85902,
+      "members": [
+        {
+          "name": "MSS-ECLO.34S",
+          "size": 255850,
+          "compressedSize": 85780,
+          "crc32": "61a877db",
+          "sha256": "92a7c2319ca27f7f1f25515d51924e881982da43f7b44115d2c3dbb3e666680b"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 255850
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-F.ZIP",
+      "sha256": "b1fd5eb57ee866322efb7aab7b39870e61c676249c5817bfac02b845ba9fdcb6",
+      "archiveBytes": 67938,
+      "members": [
+        {
+          "name": "MSS-F.34S",
+          "size": 216249,
+          "compressedSize": 67822,
+          "crc32": "69cd29a5",
+          "sha256": "591fbfcf11a09d420076bb74dc7ef1e1234e248d71252c13001f4d087e1b1a75"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 216249
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-G.ZIP",
+      "sha256": "4b723ae39dd5438ea0b2ac56aad20daa8bb23a89455825a2c97ad114bb25647a",
+      "archiveBytes": 76768,
+      "members": [
+        {
+          "name": "MSS-G.34S",
+          "size": 236027,
+          "compressedSize": 76652,
+          "crc32": "801815b4",
+          "sha256": "f9671b77879ff56932834414f9e63f52453c1b5b8ca812a86cfc5810cac237d7"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 236027
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-H-Z.ZIP",
+      "sha256": "9bc692e23e9826b510be5dc4aac27d42a398f7868bdae9cc626bce4fad6c2b0f",
+      "archiveBytes": 77686,
+      "members": [
+        {
+          "name": "MSS-H-Z.34S",
+          "size": 237517,
+          "compressedSize": 77566,
+          "crc32": "fbb50a10",
+          "sha256": "f4d9ab55cbdf5fc3119f5f1ab724ea92b115346ab692ee490301b2299e3a4f17"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 237517
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-I.ZIP",
+      "sha256": "18fd69c475eccd96e7a921978466191d406558695c996cb0b0910731c91a3312",
+      "archiveBytes": 79098,
+      "members": [
+        {
+          "name": "MSS-I.34S",
+          "size": 231803,
+          "compressedSize": 78982,
+          "crc32": "e3bf1257",
+          "sha256": "6d1062e2aef89899374a28b9c401b9aa9245bee24eac5fa69c6d6e19825398d8"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 231803
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-P.ZIP",
+      "sha256": "9529af0edda06cb4bf15a8cfaa4aaa6d5ee2c1fc7f66539bfea57a7ef3bfe278",
+      "archiveBytes": 21212,
+      "members": [
+        {
+          "name": "MSS-P.34S",
+          "size": 54296,
+          "compressedSize": 21096,
+          "crc32": "a394ab03",
+          "sha256": "0f62de72f5fe773e555858fdc8dd1e156470a278f933d0bf60dc7e44bb8b6ce0"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 54296
+    },
+    {
+      "path": "LMLO2/MSS-DATA/MSS-U.ZIP",
+      "sha256": "8add37565537843e0218ca9ff36aa0a1d2f87a178162103271011fc53f771f19",
+      "archiveBytes": 40183,
+      "members": [
+        {
+          "name": "MSS-U.34S",
+          "size": 109111,
+          "compressedSize": 40067,
+          "crc32": "ed8bbf05",
+          "sha256": "e485c791fa18adce45c89afc33386b5eaf9075b16b6fd3d463f2be366533e0a0"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 109111
+    },
+    {
+      "path": "LMLO2/PROGRAMS/CHNTSRCH.ZIP",
+      "sha256": "ffb13ff6f1f23ce3c3391b9da16091aa7e6198c368173fa0beef9c54da7e1ad3",
+      "archiveBytes": 44472,
+      "members": [
+        {
+          "name": "CHNTSRCH.SAV",
+          "size": 120185,
+          "compressedSize": 44350,
+          "crc32": "7c27f75a",
+          "sha256": "20f006934dc69d33df5da2fbf0203d8f3407ccbf6235473d9882ea7b61b91db0"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 120185
+    },
+    {
+      "path": "LMLO2/PROGRAMS/EXTR-MSS.ZIP",
+      "sha256": "c92aead3b3f8d77736adadf45f97af107d073053d78950a0fafe29a5f0f00e4a",
+      "archiveBytes": 39983,
+      "members": [
+        {
+          "name": "EXTR-MSS.SAV",
+          "size": 108020,
+          "compressedSize": 39861,
+          "crc32": "f9e28ab2",
+          "sha256": "8e6103dd258361b74f0a9f8349c7cb0739a1436f3c4c516b7bd81cc341ec0172"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 108020
+    },
+    {
+      "path": "LMLO2/PROGRAMS/KLIC.ZIP",
+      "sha256": "c9ec34779f79b3d07c6c1042a9fb2ef7fd4e9d74017afffaecc86a2ef1140a4f",
+      "archiveBytes": 36595,
+      "members": [
+        {
+          "name": "KLIC.SAV",
+          "size": 98745,
+          "compressedSize": 36481,
+          "crc32": "96b50044",
+          "sha256": "b908b19b9af26f5fadb227336877b7c8df4f70893e6c6ae7123560aed56320ce"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 98745
+    },
+    {
+      "path": "LMLO2/PROGRAMS/LOOKAT.ZIP",
+      "sha256": "8585435bb900d890a8439e7941b61ebc2d2f20cbdc30f37ebd81af513fb07fc8",
+      "archiveBytes": 34360,
+      "members": [
+        {
+          "name": "LOOKAT.SAV",
+          "size": 89700,
+          "compressedSize": 34242,
+          "crc32": "d13896c2",
+          "sha256": "5159df49b46e8c5d267c3bb8884dc6f20f649083030bc27916760009c1647f9f"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 89700
+    },
+    {
+      "path": "LMLO2/PROGRAMS/NB-WP5.ZIP",
+      "sha256": "b5acc846d31242ae065186f2c09174c148f87b1403f9b1d1813fa5af97bc8dfd",
+      "archiveBytes": 696,
+      "members": [
+        {
+          "name": "@NB-WP5.WPM",
+          "size": 1543,
+          "compressedSize": 576,
+          "crc32": "fccd7e87",
+          "sha256": "f6ff04e5c0a42a48964530a10baf5fdbdb4e93eb946f7189a5e21c00ce548016"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 1543
+    },
+    {
+      "path": "LMLO2/PROGRAMS/NB-WP6.ZIP",
+      "sha256": "bedd34a13ce6e05f4981e7f04995b50c2416866f5e4f37b3cc51d21cfe7b5d3e",
+      "archiveBytes": 4732,
+      "members": [
+        {
+          "name": "@NB-WP6.WPM",
+          "size": 13998,
+          "compressedSize": 4612,
+          "crc32": "6d8e2d4e",
+          "sha256": "191609439f68e505b31518cefafed1f65f52cb4226bd8abea517d1bf279b5640"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 13998
+    },
+    {
+      "path": "LMLO2/PROGRAMS/SNORUN.ZIP",
+      "sha256": "bb5faf3fec2ced1b1b15bef7adafd94d60d5db16f383e006484db55d07379e09",
+      "archiveBytes": 44158,
+      "members": [
+        {
+          "name": "SNORUN.EXE",
+          "size": 70621,
+          "compressedSize": 44040,
+          "crc32": "d9b9e8d9",
+          "sha256": "4b3060b932750ef6cdf70ec36426b4170c6611ec6ade7283d8052a6826d3d0db"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 70621
+    },
+    {
+      "path": "LMLO2/PROGRAMS/VIEW-MSS.ZIP",
+      "sha256": "20eab90dfbb3b3616e83ce95b4f47390ee2139d2ebacab7864f711642d64a616",
+      "archiveBytes": 31724,
+      "members": [
+        {
+          "name": "VIEW-MSS.SAV",
+          "size": 83360,
+          "compressedSize": 31602,
+          "crc32": "f12ef3fe",
+          "sha256": "4c64e3e4f88f520ae59f4cbbdb207672fe6c32609041a61bc7b51a02aa500163"
+        }
+      ],
+      "integrityError": null,
+      "memberCount": 1,
+      "uncompressedBytes": 83360
+    }
+  ],
+  "checkListReconciliation": {
+    "expectedCount": 84,
+    "matchedCount": 84,
+    "mismatchCount": 0,
+    "matched": [
+      {
+        "line": 2,
+        "name": "VIEW-MSS.SAV",
+        "size": 83360,
+        "locations": [
+          "LMLO2/PROGRAMS/VIEW-MSS.ZIP!VIEW-MSS.SAV"
+        ]
+      },
+      {
+        "line": 3,
+        "name": "LOOKAT.SAV",
+        "size": 89700,
+        "locations": [
+          "LMLO2/PROGRAMS/LOOKAT.ZIP!LOOKAT.SAV"
+        ]
+      },
+      {
+        "line": 4,
+        "name": "CHNTSRCH.SAV",
+        "size": 120185,
+        "locations": [
+          "LMLO2/PROGRAMS/CHNTSRCH.ZIP!CHNTSRCH.SAV"
+        ]
+      },
+      {
+        "line": 5,
+        "name": "EXTR-MSS.SAV",
+        "size": 108020,
+        "locations": [
+          "LMLO2/PROGRAMS/EXTR-MSS.ZIP!EXTR-MSS.SAV"
+        ]
+      },
+      {
+        "line": 6,
+        "name": "KLIC.SAV",
+        "size": 98745,
+        "locations": [
+          "LMLO2/PROGRAMS/KLIC.ZIP!KLIC.SAV"
+        ]
+      },
+      {
+        "line": 7,
+        "name": "@NB-WP5.WPM",
+        "size": 1543,
+        "locations": [
+          "LMLO2/PROGRAMS/NB-WP5.ZIP!@NB-WP5.WPM"
+        ]
+      },
+      {
+        "line": 8,
+        "name": "@NB-WP6.WPM",
+        "size": 13998,
+        "locations": [
+          "LMLO2/PROGRAMS/NB-WP6.ZIP!@NB-WP6.WPM"
+        ]
+      },
+      {
+        "line": 11,
+        "name": "CH-READ.ME",
+        "size": 12966,
+        "locations": [
+          "CH-READ.ME"
+        ]
+      },
+      {
+        "line": 12,
+        "name": "CH-READ.WP5",
+        "size": 16961,
+        "locations": [
+          "CH-READ.WP5"
+        ]
+      },
+      {
+        "line": 13,
+        "name": "CHNTSRCH.DOC",
+        "size": 3850,
+        "locations": [
+          "CHNTSRCH.DOC"
+        ]
+      },
+      {
+        "line": 14,
+        "name": "CHNTSRCH.WP5",
+        "size": 4682,
+        "locations": [
+          "CHNTSRCH.WP5"
+        ]
+      },
+      {
+        "line": 15,
+        "name": "ERRATA",
+        "size": 1083,
+        "locations": [
+          "ERRATA"
+        ]
+      },
+      {
+        "line": 18,
+        "name": "CHAP-1.ASC",
+        "size": 14389,
+        "locations": [
+          "LMLO1/CHAP-1-1.ZIP!CHAP-1.ASC"
+        ]
+      },
+      {
+        "line": 19,
+        "name": "CHAP-3.ASC",
+        "size": 22913,
+        "locations": [
+          "LMLO1/CHAP-1-3.ZIP!CHAP-3.ASC"
+        ]
+      },
+      {
+        "line": 20,
+        "name": "CHAP-4.ASC",
+        "size": 25548,
+        "locations": [
+          "LMLO1/CHAP-1-4.ZIP!CHAP-4.ASC"
+        ]
+      },
+      {
+        "line": 21,
+        "name": "CHAP-5.ASC",
+        "size": 19546,
+        "locations": [
+          "LMLO1/CHAP-1-5.ZIP!CHAP-5.ASC"
+        ]
+      },
+      {
+        "line": 22,
+        "name": "CHAP-9.ASC",
+        "size": 43582,
+        "locations": [
+          "LMLO1/CHAP-1-9.ZIP!CHAP-9.ASC"
+        ]
+      },
+      {
+        "line": 25,
+        "name": "AFTERWRD.V2",
+        "size": 5020,
+        "locations": [
+          "LMLO2/BOOK/AFTERWRD.ZIP!AFTERWRD.V2"
+        ]
+      },
+      {
+        "line": 26,
+        "name": "APP-7-13.ASC",
+        "size": 66264,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!APP-7-13.ASC"
+        ]
+      },
+      {
+        "line": 27,
+        "name": "APP-INTR.ASC",
+        "size": 3513,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!APP-INTR.ASC"
+        ]
+      },
+      {
+        "line": 28,
+        "name": "FSTNAMES.ASC",
+        "size": 5091,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!FSTNAMES.ASC"
+        ]
+      },
+      {
+        "line": 29,
+        "name": "KALENDAR.ASC",
+        "size": 27142,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!KALENDAR.ASC"
+        ]
+      },
+      {
+        "line": 30,
+        "name": "LIT-YEAR.ASC",
+        "size": 14427,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!LIT-YEAR.ASC"
+        ]
+      },
+      {
+        "line": 31,
+        "name": "MSS-NDXS.ASC",
+        "size": 92856,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!MSS-NDXS.ASC"
+        ]
+      },
+      {
+        "line": 32,
+        "name": "SOURCES.ASC",
+        "size": 105969,
+        "locations": [
+          "LMLO2/BOOK/APPNDCS2.ZIP!SOURCES.ASC"
+        ]
+      },
+      {
+        "line": 33,
+        "name": "CHAP-1.V2",
+        "size": 21605,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-1.ZIP!CHAP-1.V2"
+        ]
+      },
+      {
+        "line": 34,
+        "name": "CHAP-2.V2",
+        "size": 23858,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-2.ZIP!CHAP-2.V2"
+        ]
+      },
+      {
+        "line": 35,
+        "name": "CHAP-3.V2",
+        "size": 129101,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-3.ZIP!CHAP-3.V2"
+        ]
+      },
+      {
+        "line": 36,
+        "name": "CHAP-4.V2",
+        "size": 26386,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-4.ZIP!CHAP-4.V2"
+        ]
+      },
+      {
+        "line": 37,
+        "name": "CHAP-5.V2",
+        "size": 38879,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-5.ZIP!CHAP-5.V2"
+        ]
+      },
+      {
+        "line": 38,
+        "name": "CHAP-6.V2",
+        "size": 44139,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-6.ZIP!CHAP-6.V2"
+        ]
+      },
+      {
+        "line": 39,
+        "name": "CHAP-7.V2",
+        "size": 39032,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-7.ZIP!CHAP-7.V2"
+        ]
+      },
+      {
+        "line": 40,
+        "name": "CHAP-8.V2",
+        "size": 49369,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-8.ZIP!CHAP-8.V2"
+        ]
+      },
+      {
+        "line": 41,
+        "name": "CHAP-9.V2",
+        "size": 14550,
+        "locations": [
+          "LMLO2/BOOK/CHAP-2-9.ZIP!CHAP-9.V2"
+        ]
+      },
+      {
+        "line": 42,
+        "name": "CHAP-10.V2",
+        "size": 21605,
+        "locations": [
+          "LMLO2/BOOK/CHAP-210.ZIP!CHAP-10.V2"
+        ]
+      },
+      {
+        "line": 43,
+        "name": "HLIST.V2",
+        "size": 56498,
+        "locations": [
+          "LMLO2/BOOK/HLISTS2.ZIP!HLIST.V2"
+        ]
+      },
+      {
+        "line": 44,
+        "name": "INTRO.V2",
+        "size": 17523,
+        "locations": [
+          "LMLO2/BOOK/INTRO-2.ZIP!INTRO.V2"
+        ]
+      },
+      {
+        "line": 45,
+        "name": "LMO2BIBL.ASC",
+        "size": 92642,
+        "locations": [
+          "LMLO2/BOOK/LMO2BIBL.ZIP!LMO2BIBL.ASC"
+        ]
+      },
+      {
+        "line": 46,
+        "name": "PREFACE.V2",
+        "size": 9376,
+        "locations": [
+          "LMLO2/BOOK/PREFACE2.ZIP!PREFACE.V2"
+        ]
+      },
+      {
+        "line": 47,
+        "name": "QRG.V2",
+        "size": 52494,
+        "locations": [
+          "LMLO2/BOOK/QRG2.ZIP!QRG.V2"
+        ]
+      },
+      {
+        "line": 50,
+        "name": "MSS-0000.ASC",
+        "size": 63800,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-0000.ZIP!MSS-0000.ASC"
+        ]
+      },
+      {
+        "line": 51,
+        "name": "MSS-ABCD.34S",
+        "size": 158073,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-ABCD.ZIP!MSS-ABCD.34S"
+        ]
+      },
+      {
+        "line": 52,
+        "name": "MSS-EA-Z.34S",
+        "size": 97522,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-EA-Z.ZIP!MSS-EA-Z.34S"
+        ]
+      },
+      {
+        "line": 53,
+        "name": "MSS-ECLO.34S",
+        "size": 255850,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-ECLO.ZIP!MSS-ECLO.34S"
+        ]
+      },
+      {
+        "line": 54,
+        "name": "MSS-F.34S",
+        "size": 216249,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-F.ZIP!MSS-F.34S"
+        ]
+      },
+      {
+        "line": 55,
+        "name": "MSS-G.34S",
+        "size": 236027,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-G.ZIP!MSS-G.34S"
+        ]
+      },
+      {
+        "line": 56,
+        "name": "MSS-H-Z.34S",
+        "size": 237517,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-H-Z.ZIP!MSS-H-Z.34S"
+        ]
+      },
+      {
+        "line": 57,
+        "name": "MSS-I.34S",
+        "size": 231803,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-I.ZIP!MSS-I.34S"
+        ]
+      },
+      {
+        "line": 58,
+        "name": "MSS-P.34S",
+        "size": 54296,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-P.ZIP!MSS-P.34S"
+        ]
+      },
+      {
+        "line": 59,
+        "name": "MSS-U.34S",
+        "size": 109111,
+        "locations": [
+          "LMLO2/MSS-DATA/MSS-U.ZIP!MSS-U.34S"
+        ]
+      },
+      {
+        "line": 62,
+        "name": "CH-D-0.40",
+        "size": 127996,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-0.40"
+        ]
+      },
+      {
+        "line": 63,
+        "name": "CH-D-1.40",
+        "size": 125551,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-1.40"
+        ]
+      },
+      {
+        "line": 64,
+        "name": "CH-D-2.40",
+        "size": 64196,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-2.40"
+        ]
+      },
+      {
+        "line": 65,
+        "name": "CH-D-3.40",
+        "size": 110084,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-3.40"
+        ]
+      },
+      {
+        "line": 66,
+        "name": "CH-D-4.40",
+        "size": 63831,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-4.40"
+        ]
+      },
+      {
+        "line": 67,
+        "name": "CH-D-5.40",
+        "size": 245046,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-5.40"
+        ]
+      },
+      {
+        "line": 68,
+        "name": "CH-D-6.40",
+        "size": 124687,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-6.40"
+        ]
+      },
+      {
+        "line": 69,
+        "name": "CH-D-7.40",
+        "size": 234202,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-7.40"
+        ]
+      },
+      {
+        "line": 70,
+        "name": "CH-D-8-@.40",
+        "size": 206926,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-8-@.40"
+        ]
+      },
+      {
+        "line": 71,
+        "name": "CH-D-8-B.40",
+        "size": 155665,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-8-B.40"
+        ]
+      },
+      {
+        "line": 72,
+        "name": "CH-D-8-F.40",
+        "size": 115063,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-8-F.40"
+        ]
+      },
+      {
+        "line": 73,
+        "name": "CH-D-8-H.40",
+        "size": 124607,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-8-H.40"
+        ]
+      },
+      {
+        "line": 74,
+        "name": "CH-D-8-I.40",
+        "size": 186809,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-8-I.40"
+        ]
+      },
+      {
+        "line": 75,
+        "name": "CH-D-9.40",
+        "size": 20886,
+        "locations": [
+          "CHANTS/HUMBERTS.ANT/CH-D-ALL.ZIP!CH-D-9.40"
+        ]
+      },
+      {
+        "line": 78,
+        "name": "CH-D-LWD.SRT",
+        "size": 38984,
+        "locations": [
+          "CHANTS/LONGWRDS/CH-D-LWD.ZIP!CH-D-LWD.SRT"
+        ]
+      },
+      {
+        "line": 79,
+        "name": "CH-D-MEL.SRT",
+        "size": 18593,
+        "locations": [
+          "CHANTS/LONGWRDS/CH-D-MEL.ZIP!CH-D-MEL.SRT"
+        ]
+      },
+      {
+        "line": 80,
+        "name": "LWD.V41",
+        "size": 62907,
+        "locations": [
+          "CHANTS/LONGWRDS/RO-LWD.ZIP!LWD.V41"
+        ]
+      },
+      {
+        "line": 81,
+        "name": "MEL.V41",
+        "size": 47670,
+        "locations": [
+          "CHANTS/LONGWRDS/RO-MEL.ZIP!MEL.V41"
+        ]
+      },
+      {
+        "line": 84,
+        "name": "CH-RO-A.V41",
+        "size": 166348,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-A.V41"
+        ]
+      },
+      {
+        "line": 85,
+        "name": "CH-RO-B.V41",
+        "size": 102831,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-B.V41"
+        ]
+      },
+      {
+        "line": 86,
+        "name": "CH-RO-C.V41",
+        "size": 238112,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-C.V41"
+        ]
+      },
+      {
+        "line": 87,
+        "name": "CH-RO-D.V41",
+        "size": 66634,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-D.V41"
+        ]
+      },
+      {
+        "line": 88,
+        "name": "CH-RO-E.V41",
+        "size": 139066,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-E.V41"
+        ]
+      },
+      {
+        "line": 89,
+        "name": "CH-RO-F.V41",
+        "size": 38176,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-F.V41"
+        ]
+      },
+      {
+        "line": 90,
+        "name": "CH-RO-G.V41",
+        "size": 87855,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-G.V41"
+        ]
+      },
+      {
+        "line": 91,
+        "name": "CH-RO-H.V41",
+        "size": 88366,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-H.V41"
+        ]
+      },
+      {
+        "line": 92,
+        "name": "CH-RO-IK.V41",
+        "size": 92549,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-IK.V41"
+        ]
+      },
+      {
+        "line": 93,
+        "name": "CH-RO-L.V41",
+        "size": 110819,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-L.V41"
+        ]
+      },
+      {
+        "line": 94,
+        "name": "CH-RO-O.V41",
+        "size": 125859,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-O.V41"
+        ]
+      },
+      {
+        "line": 95,
+        "name": "CH-RO-P.V41",
+        "size": 13758,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-P.V41"
+        ]
+      },
+      {
+        "line": 96,
+        "name": "CH-RO-S.V41",
+        "size": 171996,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-S.V41"
+        ]
+      },
+      {
+        "line": 97,
+        "name": "CH-RO-T.V41",
+        "size": 146712,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-T.V41"
+        ]
+      },
+      {
+        "line": 98,
+        "name": "CH-RO-X.V41",
+        "size": 250892,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-X.V41"
+        ]
+      },
+      {
+        "line": 99,
+        "name": "CH-RO-Y.V41",
+        "size": 131883,
+        "locations": [
+          "CHANTS/RHYMED.OFF/ROCHANTS.ZIP!CH-RO-Y.V41"
+        ]
+      }
+    ],
+    "mismatches": []
+  }
+}

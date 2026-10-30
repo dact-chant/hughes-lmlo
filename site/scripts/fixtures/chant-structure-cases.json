@@ -1,0 +1,27 @@
+{
+  "description": "Byte-pinned fixtures backed by the loss-preserving canonical corpus; no source text is normalized before hash verification.",
+  "cases": [
+    {
+      "id": "humbert-o-antiphons",
+      "record_id": "humberts-antiphonal-ch-d-1-node-00300",
+      "member": "CH-D-1.40",
+      "member_sha256": "c22aa045486a68db48ed09419d7a64f96c1edf0aff2642cd044261a5df15515f",
+      "byte_start": 120000,
+      "byte_end_exclusive": 125104,
+      "line_start": 1461,
+      "line_end_exclusive": 1512,
+      "span_sha256": "7f274ae518539e36b81b6274ed321f227b83368042cafca85cb90f068d05fe0c",
+      "expected_chant_prefixes": ["o sapiencia", "o adonai", "o radix iesse", "o clavis david", "o oriens", "o rex gencium", "o emmanuel"],
+      "expected_chant_codes": ["19", "29", "39", "49", "59", "69", "79"]
+    },
+    {
+      "id": "rhymed-adalard",
+      "record_id": "rhymed-offices-ch-ro-a-node-00002",
+      "member": "CH-RO-A.V41",
+      "byte_start": 347,
+      "byte_end_exclusive": 35176,
+      "span_sha256": "78b328902abd15cb760903ef399aebe7302259224148d5f4fb3861f98e256438",
+      "expected_opening_roles": ["office", "information", "proper_names", "service", "chant"]
+    }
+  ]
+}

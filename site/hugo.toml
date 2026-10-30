@@ -1,0 +1,11 @@
+baseURL = "https://dact-chant.github.io/hughes-lmlo/"
+locale = "en-US"
+title = "Late Medieval Liturgical Offices"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  projectName = "Late Medieval Liturgical Offices"
+  prototypeNotice = "Research prototype; not a definitive edition."
+
+[markup.goldmark.renderer]
+  unsafe = false

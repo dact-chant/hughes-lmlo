@@ -1,0 +1,11 @@
+<section class="parsed-chant" aria-labelledby="parsed-chant-title">
+  <div class="section-heading">
+    <h2 id="parsed-chant-title">Chant contents</h2>
+    {{ with .context }}<p>Source context: {{ delimit . " · " }}</p>{{ end }}
+    <p>Chants are labeled by their opening words. Source spelling is retained, and contextual readings are marked. Open the inspection panels for the original encoding and source references.</p>
+  </div>
+  <nav aria-label="Contents of this passage" class="chant-toc"><ul>
+    {{ range .units }}{{ if or (eq .role "service") (eq .role "chant") }}<li class="toc-{{ .role }}"><a href="#{{ .id }}">{{ .title }}</a></li>{{ end }}{{ end }}
+  </ul></nav>
+  {{ partial "chant-unit.html" (dict "unit" (index .units 0) "units" .units) }}
+</section>

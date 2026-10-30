@@ -1,0 +1,163 @@
+{{ define "main" }}
+<article class="record-page">
+  <header class="page-heading">
+    <p class="eyebrow">{{ .Params.collection_label }} · {{ .Params.record_kind }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.reference_data }}
+      {{ with .expanded_name }}<p class="reference-expansion"><strong>Expanded name:</strong> {{ . }}</p>{{ end }}
+      {{ with .calendar }}<ul class="reference-calendar">{{ range . }}<li>{{ if .url }}<a href="{{ .url | relURL }}"><code>{{ .code }}</code> — {{ .label }}</a>{{ else }}<code>{{ .code }}</code> (date not expanded){{ end }}</li>{{ end }}</ul>{{ end }}
+    {{ end }}
+    {{ with .Params.source_title }}<p class="source-title">Source citation: <code>{{ . }}</code></p>{{ end }}
+    {{ with .Params.reference_data }}{{ with .note }}<p class="warning-note">{{ . }}</p>{{ end }}{{ end }}
+  </header>
+
+  {{ with .Params.reference_data.references }}
+    <section class="index-see-references" aria-labelledby="see-references-title">
+      <h2 id="see-references-title">See also</h2>
+      {{ range . }}
+        <p>Source reference: <strong>{{ .text }}</strong>{{ if eq .method "component of compound entry" }} (named within a compound entry){{ end }}.</p>
+        {{ with .targets }}
+          {{ if gt (len .) 1 }}<p>The source reference has multiple matching entries:</p>{{ end }}
+          <ul>{{ range . }}<li><a href="{{ .url | relURL }}">{{ .title }}</a><p class="result-meta">{{ .source_text }}</p></li>{{ end }}</ul>
+        {{ else }}<p>Target entry unresolved. See the original reference below.</p>{{ end }}
+      {{ end }}
+    </section>
+  {{ end }}
+
+  {{ with .Params.manuscript_connections }}
+    <section class="index-connections" aria-labelledby="connections-title">
+      <h2 id="connections-title">Connected manuscripts</h2>
+      <p>These links match the entry's codes to manuscript inventory codes. Each link opens the matching inventory line.</p>
+      {{ with .codes }}<p>Matched code{{ if gt (len .) 1 }}s{{ end }}: {{ range . }}<code>{{ . }}</code> {{ end }}</p>{{ end }}
+      {{ with .records }}
+        <p>{{ len . }} connected catalogue record{{ if ne (len .) 1 }}s{{ end }}.</p>
+        <ul class="connected-manuscripts">
+          {{ range . }}
+            <li>
+              <h3><a href="{{ (index .matches 0).url | relURL }}">{{ .title }}</a></h3>
+              <p class="result-meta">Source citation: <code>{{ .citation }}</code></p>
+              <ul>{{ range .matches }}<li><a href="{{ .url | relURL }}">Inventory line {{ .source_line }}</a>: {{ .text }}</li>{{ end }}</ul>
+            </li>
+          {{ end }}
+        </ul>
+      {{ else }}
+        <p>No exact inventory-code matches found. Alternate names and qualified codes may need checking in the source index.</p>
+      {{ end }}
+    </section>
+  {{ end }}
+
+  <dl class="source-citation">
+    <div><dt>Archive</dt><dd>{{ .Params.source_archive }}</dd></div>
+    <div><dt>Member</dt><dd>{{ .Params.source_member }}</dd></div>
+    <div><dt>Source lines</dt><dd>{{ .Params.source_line_start }}–{{ .Params.source_line_end_inclusive }} (inclusive; exclusive end {{ .Params.source_line_end_exclusive }})</dd></div>
+    <div><dt>Byte offsets</dt><dd>{{ .Params.source_byte_start }}–{{ .Params.source_byte_end_exclusive }} (end exclusive)</dd></div>
+    <div><dt>Member SHA-256</dt><dd><code>{{ .Params.source_member_sha256 }}</code></dd></div>
+  </dl>
+
+  {{ with .Params.parsed_data }}
+    <section class="parsed-manuscript" aria-labelledby="parsed-title">
+      <div class="section-heading">
+        <h2 id="parsed-title">Parsed manuscript record</h2>
+        <p>{{ .notice }}</p>
+      </div>
+      {{ if eq .status "unheaded" }}
+        <p>See the original passage below for the library references.</p>
+      {{ else }}
+        {{ with .identity }}
+          <dl class="parsed-identity">
+            <div><dt>Full citation</dt><dd>{{ .citation }}</dd></div>
+            {{ if .collective_description }}<div><dt>Record scope</dt><dd>Collective manuscript description.</dd></div>{{ end }}
+            {{ with .head_qualifications }}<div><dt>Source-head variation</dt><dd>{{ delimit . "; " }}</dd></div>{{ end }}
+            {{ with .location_index }}<div><dt>Level-1 library/fonds index</dt><dd><code>{{ . }}</code></dd></div>{{ end }}
+            <div><dt>Library siglum</dt><dd><code>{{ .location_library_siglum }}</code></dd></div>
+            {{ with .location_fonds }}<div><dt>Fonds</dt><dd>{{ . }}</dd></div>{{ end }}
+            <div><dt>Manuscript call-number index</dt><dd><code>{{ .indexed_call_number }}</code></dd></div>
+            {{ with .readable_call_number }}<div><dt>Readable call number</dt><dd>{{ . }}</dd></div>{{ end }}
+            {{ range $key, $value := .description_context }}<div><dt>{{ if eq $key "holding_institution" }}Holding institution (source wording){{ else }}{{ $key }}{{ end }}</dt><dd>{{ $value.value }} <span class="parsed-source-line">{{ if $value.inherited }}Inherited from shared heading · {{ end }}source line {{ $value.source_line }}</span></dd></div>{{ end }}
+            <div><dt>Initial section index</dt><dd><code>|s{{ .indexed_section }}</code> · {{ if eq .indexed_section "1" }}general information{{ else }}{{ .indexed_section }}{{ end }}</dd></div>
+          </dl>
+        {{ end }}
+
+        {{ with .preamble }}
+          <details class="manuscript-preamble"><summary>Shared headings and introductory notes</summary>
+            <ul>{{ range . }}<li>{{ .text }} <span class="parsed-source-line">Source line {{ .source_line }}</span></li>{{ end }}</ul>
+          </details>
+        {{ end }}
+
+        {{ with .general_information }}
+          <h3>General information</h3>
+          <dl class="parsed-fields">
+            {{ range . }}{{ template "manuscript-field" . }}{{ end }}
+          </dl>
+        {{ end }}
+
+        {{ with .inventory_intro }}
+          <section class="parsed-section">
+            <h3>Inventory opening notes</h3>
+            <ol class="parsed-entries">
+              {{ range . }}{{ template "parsed-entry" . }}{{ end }}
+            </ol>
+          </section>
+        {{ end }}
+
+        {{ range .sections }}
+          <section class="parsed-section" id="ms-section-{{ .source_byte_start }}">
+            <h3>{{ .label }} <span class="parsed-section-type">{{ .section_type }}</span></h3>
+            <p class="parsed-section-marker">Index section <code>|s{{ .marker }}</code> · source line {{ .source_line }}</p>
+            {{ if eq .role "information" }}
+              <p class="interpretation-status">Catalogue information.</p>
+              <dl class="parsed-fields">{{ range .fields }}{{ template "manuscript-field" . }}{{ end }}</dl>
+            {{ else }}{{ with .entries }}
+              <ol class="parsed-entries">
+                {{ range . }}{{ template "parsed-entry" . }}{{ end }}
+              </ol>
+            {{ else }}
+              <p>No entry lines were recognized in this section.</p>
+            {{ end }}{{ end }}
+          </section>
+        {{ end }}
+      {{ end }}
+    </section>
+  {{ end }}
+
+  {{ with .Params.parsed_chant }}
+    {{ partial "chant-passage.html" . }}
+  {{ end }}
+
+  <section class="source-passage" aria-labelledby="passage-title">
+    <div class="section-heading">
+      <h2 id="passage-title">Source passage preview</h2>
+      <p>Decoded from the original CP437 text. Formatting and control bytes appear as visible markers.</p>
+    </div>
+    {{ if .Params.parsed_chant }}
+      <details><summary>Inspect the original encoded passage</summary><pre><code>{{ .Params.display_text }}</code></pre></details>
+    {{ else }}<pre><code>{{ .Params.display_text }}</code></pre>{{ end }}
+  </section>
+  <p><a href="{{ printf "search/?collection=%s" .Params.collection | relURL }}">← Back to search this collection</a></p>
+</article>
+{{ end }}
+
+{{ define "parsed-entry" }}
+  <li class="parsed-entry" id="ms-entry-{{ .source_byte_start }}" {{ if .indentation }}data-source-indent="{{ .indentation }}"{{ end }}>
+    {{ with .marker_label }}<span class="parsed-entry-marker"><code>{{ $.marker }}</code> · {{ . }}:</span>{{ end }}
+    {{ with .occasion_label }}<strong class="inventory-reading">{{ . }}</strong>{{ end }}
+    <span>{{ .text }}</span>
+    {{ with .folio_reference }}<span class="parsed-folio">Folio/page: {{ . }}</span>{{ end }}
+    <span class="parsed-source-line">Source line{{ if ne .source_line .source_line_end }}s{{ end }} {{ .source_line }}{{ if ne .source_line .source_line_end }}–{{ .source_line_end }}{{ end }}</span>
+    {{ with .annotations }}<details class="inventory-annotations"><summary>Parsed source annotations</summary><dl>
+      {{ range . }}<div><dt>{{ .label }}{{ if .questioned }} · questioned in source{{ end }}</dt><dd>{{ .value }} <code>{{ .code }}</code><span class="parsed-source-line">{{ .reference }}</span></dd></div>{{ end }}
+    </dl></details>{{ end }}
+  </li>
+{{ end }}
+
+{{ define "manuscript-field" }}
+  <div>
+    <dt>{{ .label }} <span class="parsed-source-line">line {{ .source_line }}</span></dt>
+    <dd>{{ .value }}
+      {{ with .assessment }}<p class="interpretation-status">{{ . }}</p>{{ end }}
+      {{ if .questioned }}<p class="chant-warning">This source statement includes questioned material; consult its exact wording.</p>{{ end }}
+      {{ with .details }}<ul class="manuscript-details">{{ range . }}<li><strong>{{ .label }}:</strong> {{ .value }}{{ with .qualification }} · {{ . }}{{ end }}{{ with .unexpanded_suffix }} · literal suffix <code>{{ . }}</code>{{ end }} <span class="interpretation-status">({{ .status }})</span></li>{{ end }}</ul>{{ end }}
+      {{ with .index_terms }}<p class="parsed-index-form">Indexed form: <code>{{ . }}</code></p>{{ end }}
+    </dd>
+  </div>
+{{ end }}

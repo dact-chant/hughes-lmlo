@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "scope": "full-corpus",
+  "flexsearchVersion": "0.8.212",
+  "approvedIndexBudgetBytes": {
+    "aggregateTargetGzip": 8000000,
+    "aggregateGzip": 10000000,
+    "perCollectionGzip": 10000000
+  },
+  "collections": [
+    {
+      "collection": "manuscript-reference-index",
+      "documentCount": 1424,
+      "indexJsonBytes": 362468,
+      "indexGzipBytes": 60031,
+      "metadataJsonBytes": 554249,
+      "metadataGzipBytes": 48137,
+      "searchAssetsJsonBytes": 916717,
+      "searchAssetsGzipBytes": 108168
+    },
+    {
+      "collection": "manuscript-sources",
+      "documentCount": 2013,
+      "indexJsonBytes": 4312304,
+      "indexGzipBytes": 762649,
+      "metadataJsonBytes": 1059811,
+      "metadataGzipBytes": 180003,
+      "searchAssetsJsonBytes": 5372115,
+      "searchAssetsGzipBytes": 942652
+    },
+    {
+      "collection": "humberts-antiphonal",
+      "documentCount": 248,
+      "indexJsonBytes": 1719188,
+      "indexGzipBytes": 244057,
+      "metadataJsonBytes": 123446,
+      "metadataGzipBytes": 23808,
+      "searchAssetsJsonBytes": 1842634,
+      "searchAssetsGzipBytes": 267865
+    },
+    {
+      "collection": "rhymed-offices",
+      "documentCount": 70,
+      "indexJsonBytes": 2026191,
+      "indexGzipBytes": 266914,
+      "metadataJsonBytes": 35278,
+      "metadataGzipBytes": 8716,
+      "searchAssetsJsonBytes": 2061469,
+      "searchAssetsGzipBytes": 275630
+    }
+  ],
+  "totals": {
+    "documentCount": 3755,
+    "indexJsonBytes": 8420151,
+    "indexGzipBytes": 1333651,
+    "metadataJsonBytes": 1772784,
+    "metadataGzipBytes": 260664,
+    "searchAssetsJsonBytes": 10192935,
+    "searchAssetsGzipBytes": 1594315
+  }
+}

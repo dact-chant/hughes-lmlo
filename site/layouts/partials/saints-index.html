@@ -1,0 +1,26 @@
+<article class="page-content saints-index">
+  <h1>{{ .Title }}</h1>
+  <p>Names, abbreviations and dates from the LMLO source index. A saint may appear under several names, and several saints or feasts can share a date. Each listing links to its source entry.</p>
+  <nav aria-label="Saints index views"><a href="{{ "saints/" | relURL }}">By name or abbreviation</a> · <a href="{{ "saints/calendar/" | relURL }}">By date</a></nav>
+  {{ if .Params.calendar_view }}
+    <p>Calendar codes use month and day: <code>K 0423</code> means 23 April. Entries retain local dates, qualifications and question marks. The calendar lists entries with readable fixed dates.</p>
+    <nav class="calendar-toc" aria-label="Dates">
+      {{ range $index, $month := slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December" }}
+        {{ $prefix := printf "%02d" (add $index 1) }}
+        <section class="calendar-month" aria-labelledby="calendar-month-{{ $prefix }}">
+          <h2 id="calendar-month-{{ $prefix }}">{{ $month }}</h2>
+          <div class="calendar-month-days">{{ range hugo.Data.saints.dates }}{{ if hasPrefix .key $prefix }}<a href="#k-{{ .key }}" aria-label="{{ .label }}">{{ index (split .label " ") 0 }}</a>{{ end }}{{ end }}</div>
+        </section>
+      {{ end }}
+    </nav>
+    {{ range hugo.Data.saints.dates }}
+      <section id="k-{{ .key }}" class="calendar-day">
+        <h2>{{ .label }} <code>K {{ .key }}</code></h2>
+        <ul class="saints-list">{{ range .entries }}<li><a href="{{ .url | relURL }}">{{ .title }}{{ with .expanded_name }} — {{ . }}{{ end }}</a> · {{ range .matched_codes }}<code>{{ . }}</code> {{ end }}<p class="result-meta">{{ .source_text }}</p></li>{{ end }}</ul>
+      </section>
+    {{ end }}
+  {{ else }}
+    <p>{{ len hugo.Data.saints.entries }} current name/reference entries. Obsolete shortforms and reproduction codes remain separately labeled in the <a href="{{ "browse/manuscript-reference-index/" | relURL }}">full source index</a>.</p>
+    <ul class="saints-list">{{ range hugo.Data.saints.entries }}<li><a href="{{ .url | relURL }}">{{ .title }}{{ with .expanded_name }} — {{ . }}{{ end }}</a><p class="result-meta">{{ .source_text }}</p></li>{{ end }}</ul>
+  {{ end }}
+</article>

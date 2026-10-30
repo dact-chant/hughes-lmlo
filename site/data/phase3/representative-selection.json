@@ -1,0 +1,32 @@
+[
+  {
+    "id": "manuscript-sources-mss-abcd-record-0001",
+    "collection": "manuscript-sources",
+    "title": "Bregenz · Mehrerau Klosterarchiv"
+  },
+  {
+    "id": "manuscript-sources-mss-abcd-record-0002",
+    "collection": "manuscript-sources",
+    "title": "Graz · Universitätsbibliothek · AGU ms 1"
+  },
+  {
+    "id": "manuscript-sources-mss-p-record-0049",
+    "collection": "manuscript-sources",
+    "title": "Lisbon library-reference block (unheaded source block)"
+  },
+  {
+    "id": "manuscript-reference-index-mss-0000-row-0001",
+    "collection": "manuscript-reference-index",
+    "title": "10000.martyrs · feast-name reference"
+  },
+  {
+    "id": "humberts-antiphonal-ch-d-1-node-00002",
+    "collection": "humberts-antiphonal",
+    "title": "Humbert's Antiphonal · Advent 1"
+  },
+  {
+    "id": "rhymed-offices-ch-ro-a-node-00002",
+    "collection": "rhymed-offices",
+    "title": "Rhymed Office · Adalard (AD00)"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "aggregateTargetGzip": 8000000,
+  "aggregateGzip": 10000000,
+  "perCollectionGzip": 10000000
+}

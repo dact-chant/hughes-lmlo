@@ -1,0 +1,48 @@
+{{ $units := .units }}
+{{ with .unit }}
+    {{ $unit := . }}
+    <section id="{{ .id }}" class="chant-unit chant-unit-{{ .role }}" data-parent-id="{{ .parent_id }}">
+      {{ if eq .role "chant" }}<h5><a class="chant-anchor" href="#{{ .id }}">{{ .title }}</a></h5>{{ else if or (eq .role "occasion") (eq .role "office") }}<h3>{{ .title }}</h3>{{ else }}<h4>{{ .title }}</h4>{{ end }}
+      <p class="parsed-source-line">{{ .role }} · source line {{ .line }}</p>
+      {{ with .metadata }}<dl class="parsed-fields">
+        {{ range . }}<div><dt>{{ if eq .type "folio" }}Manuscript location{{ else if eq .type "qualifier" }}Qualifier{{ else }}Calendar code (literal){{ end }}</dt><dd>{{ if eq .type "folio" }}f. {{ end }}{{ .value }}{{ with .location_note }} · {{ . }}{{ end }}</dd></div>{{ end }}
+      </dl>{{ end }}
+      {{ with .fields }}<dl class="parsed-fields">
+        {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}{{ if eq .status "contextual" }} <span class="interpretation-status">(contextual)</span>{{ end }}{{ if eq .status "unresolved" }} <span class="interpretation-status">(not expanded)</span>{{ end }}</dd></div>{{ end }}
+      </dl>{{ end }}
+      {{ range .texts }}
+        {{ if .variant }}<p class="chant-apparatus"><strong>Variant</strong> <span class="interpretation-status">({{ .tag }})</span>: {{ .text }}</p>
+        {{ else }}<p class="chant-text" lang="la">{{ with .stanza }}<span class="interpretation-status">Stanza {{ . }} · </span>{{ end }}{{ .text }}</p>{{ end }}
+      {{ end }}
+      {{ with .notes }}<aside class="chant-notes" aria-label="Source editorial notes"><h6>Editorial notes</h6>
+        {{ range . }}<p>{{ .text }} <span class="parsed-source-line">Source line {{ .line }}</span></p>{{ end }}
+      </aside>{{ end }}
+      {{ range .music }}
+        {{ if eq .status "pitch_preview" }}
+          <p class="volpiano-caption">Pitch preview · final displayed at {{ .display_final }}, with octave chosen for display. The preview omits ornamental, clef and articulation shapes. Line breaks follow screen width.</p>
+          {{ with .accidental_reading }}<p class="accidental-reading">{{ . }}</p>{{ end }}
+          <div class="chant-score">
+            {{ range .words }}<div class="score-word"><div class="volpiano-line" tabindex="0" role="img" aria-label="{{ .text }}: {{ .pitches }}">{{ .notation }}</div><span lang="la">{{ .text }}</span></div>{{ end }}
+          </div>
+        {{ else }}
+          <p class="chant-warning"><strong>Musical preview withheld.</strong> {{ delimit .reasons " " }}</p>
+        {{ end }}
+        <details class="chant-ancillary"><summary>Inspect word-aligned pitch positions · line {{ .line }}</summary>
+          {{ if .accidental_reading }}<p>Pitch names follow the B-sign reading above; Bb means B-flat. The octave is chosen for display.</p>{{ else }}<p>Pitch positions are shown without accidental inflections. The octave is chosen for display.</p>{{ end }}
+          <ul class="chant-word-list">{{ range .words }}<li><span>{{ .text }}</span>: <code>{{ .pitches }}</code></li>{{ end }}</ul>
+        </details>
+      {{ end }}
+      {{ with .melismas }}<details class="chant-ancillary"><summary>Melismas and source-index checks</summary><ul>
+        {{ range . }}<li>{{ .word }}, syllable {{ .syllable }}: {{ .pitches }} encoded pitch symbols · check: {{ .status }}</li>{{ end }}
+      </ul></details>{{ end }}
+      <details class="chant-ancillary technical-inspection"><summary>Technical encoding and interpretation evidence</summary>
+        <p>Source index: <code>{{ .code }}</code>. Original block positions are member byte offsets (end exclusive).</p>
+        {{ with .fields }}<ul>{{ range . }}<li>{{ .label }}: {{ .value }} · {{ .status }} · {{ .reference }}</li>{{ end }}</ul>{{ end }}
+        {{ range .inspection }}<div><p><strong>{{ .kind }}</strong> · line {{ .line }} · bytes {{ .byte_start }}–{{ .byte_end }}</p><pre><code>{{ .text }}</code></pre>{{ with .warnings }}<p class="chant-warning">Retained diagnostics: {{ delimit . ", " }}</p>{{ end }}</div>{{ end }}
+        {{ with .problems }}<h6>Ancillary discrepancies or unverified comparisons</h6><ul>{{ range . }}<li>{{ .type }}{{ with .word }} · {{ . }}{{ end }}: {{ .status }}</li>{{ end }}</ul>{{ end }}
+        {{ with .warnings }}<p class="chant-warning">Context warnings: {{ delimit . ", " }}</p>{{ end }}
+        {{ with .accidental_review }}<p class="chant-warning">Accidental cases retained for review: {{ delimit . ", " }}</p>{{ end }}
+      </details>
+      {{ range $units }}{{ if eq .parent_id $unit.id }}{{ partial "chant-unit.html" (dict "unit" . "units" $units) }}{{ end }}{{ end }}
+    </section>
+{{ end }}
